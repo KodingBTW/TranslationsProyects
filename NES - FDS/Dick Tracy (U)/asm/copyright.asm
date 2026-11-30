@@ -1,0 +1,1 @@
+db "traducido por koda - 2026"

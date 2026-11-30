@@ -24,7 +24,7 @@ Salvaje<END>
 |
 @7
 ;003FC283{Fire<END>}#6
-Fuego<END>
+Fugaz<END>
 |
 @8
 ;003FC288{Silver<END>}#8
@@ -60,103 +60,103 @@ B-DaDios<END>
 |
 @16
 ;003FC2C3{GO YAMATO!<END>}#12
-GO YAMATO!<END>
+¡VE, YAMATO!<END>
 |
 @17
 ;003FC2CE{HEY TOMMI!<END>}#12
-HEY TOMMI!<END>
+¡OYE TOMMI!<END>
 |
 @18
 ;003FC2D9{B-DAFIRING<END>}#12
-B-DAFIRING<END>
+B-DADISPARO<END>
 |
 @19
 ;003FC2E4{SHOOT IT!!<END>}#12
-SHOOT IT!!<END>
+¡¡DISPARA!!<END>
 |
 @20
 ;003FC2EF{THE BOTTLE<END>}#12
-THE BOTTLE<END>
+LA BOTELLA<END>
 |
 @21
 ;003FC2FA{HARD TEETH<END>}#12
-HARD TEETH<END>
+DIENTES DUROS<END>
 |
 @22
 ;003FC305{VENOMOUS TAIL<END>}#15
-VENOMOUS TAIL<END>
+COLA VENENO<END>
 |
 @23
 ;003FC313{TONS OF BALLS<END>}#15
-TONS OF BALLS<END>
+UN MONTÓN DE PELOTAS<END>
 |
 @24
 ;003FC321{GLEAMING FANG<END>}#15
-GLEAMING FANG<END>
+COLMILLO BRILLANTE<END>
 |
 @25
 ;003FC32F{YOKUSAIMARU!<END>}#14
-YOKUSAIMARU!<END>
+¡YOKUSAIMARU!<END>
 |
 @26
 ;003FC33C{A BLOODY BODY<END>}#15
-A BLOODY BODY<END>
+UN CUERPO DE SANGRE<END>
 |
 @27
 ;003FC34A{GUST OF WIND!<END>}#15
-GUST OF WIND!<END>
+¡RÁFAGA DE VIENTO!<END>
 |
 @28
 ;003FC358{MONGREL FANG!<END>}#15
-MONGREL FANG!<END>
+¡COLMILLO CHUCHO!<END>
 |
 @29
 ;003FC366{SHADOWY ARMOR<END>}#15
-SHADOWY ARMOR<END>
+ARMADURA OSCURA<END>
 |
 @30
 ;003FC374{GOLDEN ARMOR!<END>}#15
-GOLDEN ARMOR!<END>
+¡ARMADURA DORADA!<END>
 |
 @31
 ;003FC382{REVIVAL OF EVIL<END>}#17
-REVIVAL OF EVIL<END>
+RESURGIR DEL MAL<END>
 |
 @32
 ;003FC392{LET'S B-DAFIRE!<END>}#17
-LET'S B-DAFIRE!<END>
+¡VAMOS A DARLO B-DAFUEGO!<END>
 |
 @33
 ;003FC3A2{GIFT FROM ATLUS<END>}#17
-GIFT FROM ATLUS<END>
+REGALO DE ATLUS<END>
 |
 @34
 ;003FC3B2{THE SWIFT WINGS<END>}#17
-THE SWIFT WINGS<END>
+ALA RÁPIDA<END>
 |
 @35
 ;003FC3C2{FEROCIOUS WOLF!<END>}#17
-FEROCIOUS WOLF!<END>
+¡LOBO FEROZ!<END>
 |
 @36
 ;003FC3D2{THE RAZING FIRE<END>}#17
-THE RAZING FIRE<END>
+INCENDIO DEVASTADOR<END>
 |
 @37
 ;003FC3E2{DEVILISH FIGURE<END>}#17
-DEVILISH FIGURE<END>
+FIGURA MALÉVOLA<END>
 |
 @38
 ;003FC3F2{STRONG RED GALE<END>}#17
-STRONG RED GALE<END>
+VENTISCA ROJA<END>
 |
 @39
 ;003FC402{Set a SA to<END>}#13
-Asigna una HE<END>
+Elige una HE<END>
 |
 @40
 ;003FC40E{a button.<END>}#11
-a un botón.<END>
+pulsando a.<END>
 |
 @41
 ;003FC418{Choose a SA.<END>}#14
@@ -164,15 +164,15 @@ Elige una HE.<END>
 |
 @42
 ;003FC425{Choose a file<END>}#15
-Elige un<END>
+Elige un archivo<END>
 |
 @43
 ;003FC433{to copy to.<END>}#13
-perfil.<END>
+para copiar.<END>
 |
 @44
 ;003FC43F{Is it OK to copy it?<END>}#22
-¿Quieres copiarlo?<END>
+¿Está bien copiarlo?<END>
 |
 @45
 ;003FC454{Yes<END>}#5
@@ -188,59 +188,59 @@ Este B-Daman no<END>
 |
 @48
 ;003FC46F{be copied.<END>}#12
-puede ser copiado.<END>
+peude ser copiado.<END>
 |
 @49
 ;003FC47A{The character skill<END>}#21
-The character skill<END>
+La habilidad del B-Daman<END>
 |
 @50
 ;003FC48E{can't be changed.<END>}#19
-can't be changed.<END>
+no se puede modificar.<END>
 |
 @51
 ;003FC4A0{The data has been<END>}#19
-The data has been<END>
+Los datos han sido<END>
 |
 @52
 ;003FC4B2{successfully copied.<END>}#22
-successfully copied.<END>
+copiados correctamente.<END>
 |
 @53
 ;003FC4C7{You don't have<END>}#16
-You don't have<END>
+No tienes un<END>
 |
 @54
 ;003FC4D6{your own B-Daman.<END>}#19
-your own B-Daman.<END>
+B-Daman propio.<END>
 |
 @55
 ;003FC4E8{You have no parts.<END>}#20
-You have no parts.<END>
+No tienes piezas.<END>
 |
 @56
 ;003FC4FB{You have no SAs.<END>}#18
-You have no SAs.<END>
+No tienes HE.<END>
 |
 @57
 ;003FC50C{Some parts will be<END>}#20
-Some parts will be<END>
+Algunas piezas serán<END>
 |
 @58
 ;003FC51F{unequipped by <END>}#16
-unequipped by <END>
+desequipadas al<END>
 |
 @59
 ;003FC52E{equipping this part.<END>}#22
-equipping this part.<END>
+equipar esta pieza.<END>
 |
 @60
 ;003FC543{Still want to equip?<END>}#22
-Still want to equip?<END>
+¿Aún la quieres equipar?<END>
 |
 @61
 ;003FC558{Yes<END>}#5
-Yes<END>
+Sí<END>
 |
 @62
 ;003FC55C{No<END>}#4
@@ -248,35 +248,35 @@ No<END>
 |
 @63
 ;003FC55F{Unable to equip this<END>}#22
-Unable to equip this<END>
+No se puede equipar esto<END>
 |
 @64
 ;003FC574{without changing core.<END>}#24
-without changing core.<END>
+sin cambiar el núcleo.<END>
 |
 @65
 ;003FC58B{Unable to choose any<END>}#22
-Unable to choose any<END>
+No se puede elegir ninguna<END>
 |
 @66
 ;003FC5A0{parts with this core.<END>}#23
-parts with this core.<END>
+pieza con este núcleo.<END>
 |
 @67
 ;003FC5B6{The SA has changed<END>}#20
-The SA has changed<END>
+La HE ha cambiado<END>
 |
 @68
 ;003FC5C9{because the equipped<END>}#22
-because the equipped<END>
+porque se cambió<END>		
 |
 @69
 ;003FC5DE{part was changed.<END>}#19
-part was changed.<END>
+la pieza equipada.<END>
 |
 @70
 ;003FC5F0{You have no complete<END>}#22
-You have no complete<END>
+No has completado<END>
 |
 @71
 ;003FC605{B-Daman.<END>}#10
@@ -284,11 +284,11 @@ B-Daman.<END>
 |
 @72
 ;003FC60E{You have collected<END>}#20
-You have collected<END>
+¡Has reunido todas<END>
 |
 @73
 ;003FC621{all the parts for <END>}#20
-all the parts for <END>
+las piezas para<END>
 |
 @74
 ;003FC634{!<END>}#3
@@ -296,11 +296,11 @@ all the parts for <END>
 |
 @75
 ;003FC636{You can now use a<END>}#19
-You can now use a<END>
+¡Ahora puedes usar un<END>
 |
 @76
 ;003FC648{Special Attack with<END>}#21
-Special Attack with<END>
+Ataque Especial con<END>
 |
 @77
 ;003FC65C{!<END>}#3
@@ -308,31 +308,31 @@ Special Attack with<END>
 |
 @78
 ;003FC65E{Zero Code entered!<END>}#20
-Zero Code entered!<END>
+¡Código Zero ingresado!<END>
 |
 @79
 ;003FC671{Error!<END>}#8
-Error!<END>
+¡Error!<END>
 |
 @80
 ;003FC678{Zero code is incorrect.<END>}#25
-Zero code is incorrect.<END>
+Código Zero incorrecto.<END>
 |
 @81
 ;003FC690{Loading completed.<END>}#20
-Loading completed.<END>
+Carga completada.<END>
 |
 @82
 ;003FC6A3{That Zero Code has<END>}#20
-That Zero Code has<END>
+El Código Zero ya<END>
 |
 @83
 ;003FC6B6{already been entered.<END>}#23
-already been entered.<END>
+se ha introducido.<END>
 |
 @84
 ;003FC6CC{You got<END>}#9
-You got<END>
+¡Tienes<END>
 |
 @85
 ;003FC6D4{!<END>}#3
@@ -340,7 +340,7 @@ You got<END>
 |
 @86
 ;003FC6D6{You received<END>}#14
-You received<END>
+¡Has recibido<END>
 |
 @87
 ;003FC6E3{ ฿!<END>}#5
@@ -352,15 +352,15 @@ You received<END>
 |
 @89
 ;003FC6E9{loaded but sold for ฿<END>}#23
-loaded but sold for ฿<END>
+Viene equipado, pero se<END>
 |
 @90
 ;003FC6FF{since you have it.<END>}#20
-since you have it.<END>
+vendió por ฿.<END>
 |
 @91
 ;003FC712{That's <END>}#9
-That's <END>
+Son <END>
 |
 @92
 ;003FC71A{ ฿.<END>}#5
@@ -368,11 +368,11 @@ That's <END>
 |
 @93
 ;003FC71E{I'll buy it.<END>}#14
-I'll buy it.<END>
+Lo compraré.<END>
 |
 @94
 ;003FC72B{No, thanks. <END>}#14
-No, thanks. <END>
+No, gracias.<END>
 |
 @95
 ;003FC738{Is <END>}#5
@@ -380,11 +380,11 @@ Son <END>
 |
 @96
 ;003FC73C{ ฿ OK?<END>}#8
- ฿ ¿Está bien?<END>
+ ฿, ¿Vale?<END>
 |
 @97
 ;003FC743{Okay.      <END>}#13
-Bien.      <END>
+Vale.           <END>
 |
 @98
 ;003FC74F{No, thanks.<END>}#13
@@ -396,35 +396,35 @@ No tienes<END>
 |
 @100
 ;003FC76A{enough ฿.<END>}#11
-suficiente ฿.<END>
+suficientes ฿.<END>
 |
 @101
 ;003FC774{You can't sell a part<END>}#23
-No puedes vender<END>
+No se puede vender una<END>
 |
 @102
 ;003FC78A{that is currently<END>}#19
-una pieza que<END>
+pieza que está<END>
 |
 @103
 ;003FC79C{equipped.<END>}#11
-está equipada.<END>
+actualmente equipada.<END>
 |
 @104
 ;003FC7A6{You can't sell<END>}#16
-You can't sell<END>
+No puedes vender<END>
 |
 @105
 ;003FC7B5{this part.<END>}#12
-this part.<END>
+esta pieza.<END>
 |
 @106
 ;003FC7C0{You already have<END>}#18
-You already have<END>
+Ya tienes esta<END>
 |
 @107
 ;003FC7D1{this part.<END>}#12
-this part.<END>
+pieza.<END>
 |
 @108
 ;003FC7DC{Save the game?<END>}#16
@@ -444,15 +444,15 @@ Guardando datos.<END>
 |
 @112
 ;003FC7FF{Do not turn off<END>}#17
-No apagues la<END>
+No apagues<END>
 |
 @113
 ;003FC80F{the GBA.<END>}#10
-GBA.<END>
+la GBA.<END>
 |
 @114
 ;003FC818{The game has been<END>}#19
-El juego se ha<END>
+El juego ha sido<END>
 |
 @115
 ;003FC82A{saved successfully.<END>}#21
@@ -460,15 +460,15 @@ guardado correctamente.<END>
 |
 @116
 ;003FC83E{Unable to save data.<END>}#22
-Unable to save data.<END>
+No se pueden guardar los datos.<END>
 |
 @117
 ;003FC853{All parts collected!<END>}#22
-All parts collected!<END>
+¡Ya tienes todas las piezas!<END>
 |
 @118
 ;003FC868{You get Disguise!<END>}#19
-You get Disguise!<END>
+¡Obtienes un Disfraz!<END>
 |
 @119
 ;003FC87A{<END>}#2

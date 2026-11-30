@@ -1,450 +1,451 @@
 @1
+;ANCHO 27 caracteres
 ;003BDE6B{Welcome to the B-Daworld!<NEXT>I'm gonna give you some<LINE>basic instructions for<LINE>       B-Dabattling.<END2>}#95
-¡Bienvenido al B-Damundo!<NEXT>Te voy a dar unas<LINE>instrucciones básicas para<LINE>       las B-Dabatallas.<END2>
+¡Bienvenido al B-Damundo!<NEXT>Te daré una explicación<LINE>básica de las B-Dabatallas.<END2><LINE>
 |
 @2
 ;003BDECA{Oh, but first I have to<LINE>tell you something very<LINE>       important...<END2>}#69
-Oh, but first I have to<LINE>tell you something very<LINE>       important...<END2>
+Pero, primero debo decirte<LINE>algo muy importante...<END2>
 |
 @3
 ;003BDF0E{Real B-Daplayers use their<LINE>B-Daman properly.<END2>}#46
-Real B-Daplayers use their<LINE>B-Daman properly.<END2>
+Un verdadero B-Dajugador<LINE>usa su B-Daman de manera<LINE>       apropiada.<END2>
 |
 @4
 ;003BDF3B{A B-Daman shouldn't be used<LINE>for harm. Don't shoot<LINE>       people with them.<END2>}#76
-A B-Daman shouldn't be used<LINE>for harm. Don't shoot<LINE>       people with them.<END2>
+Un B-Daman no debe usarse<LINE>para dañar. No le dispares<LINE>       a las personas.<END2>
 |
 @5
 ;003BDF86{Promise me that you'll<LINE>respect this one rule.<END2>}#47
-Promise me that you'll<LINE>respect this one rule.<END2>
+Prométeme que respetarás<LINE>esta única regla.<END2>
 |
 @6
 ;003BDFB4{Okay then, let's begin.<END2>}#25
-Okay then, let's begin.<END2>
+Muy bien vamos a empezar.<END2>
 |
 @7
 ;003BDFCC{First, look at this.<END2>}#22
-First, look at this.<END2>
+Primero, pon atención a<LINE>esto.<END2>
 |
 @8
 ;003BDFE1{This is your B-Daman.<END2>}#23
-This is your B-Daman.<END2>
+Este es tu B-Daman.<END2>
 |
 @9
 ;003BDFF7{These are your charged<LINE>B-Daballs.<END2>}#35
-These are your charged<LINE>B-Daballs.<END2>
+Estas son tus B-Dabombas<LINE>cargadas.<END2>
 |
 @10
 ;003BE019{You can only hold up to two<LINE>B-Daballs now, but you can<LINE>get more depending on<LINE>which parts you equip.<END2>}#101
-You can only hold up to two<LINE>B-Daballs now, but you can<LINE>get more depending on<LINE>which parts you equip.<END2>
+Por el momento solo puedes<LINE>tener cargadas dos<LINE>B-Dabombas, pero puedes<LINE>conseguir más dependiendo<LINE>de cuales piezas te<LINE>equipes.<END2>
 |
 @11
 ;003BE07D{Next, I'll tell you how to<LINE>fire your B-Daballs.<END2>}#49
-Next, I'll tell you how to<LINE>fire your B-Daballs.<END2>
+Ahora, te diré como<LINE>disparar tus B-Dabombas.<END2>
 |
 @12
 ;003BE0AD{This is your sight.<END2>}#21
-This is your sight.<END2>
+Esta es tu mira.<END2>
 |
 @13
 ;003BE0C1{Aim with the sight, and<WAIT><LINE>press the A Button to fire<LINE>B-Daballs!<END2>}#64
-Aim with the sight, and<WAIT><LINE>press the A Button to fire<LINE>B-Daballs!<END2>
+¡Apunta con la mira, y<LINE>pulsa el botón A para<LINE>disparar tus B-Dabombas!<END2>
 |
 @14
 ;003BE100{Now then, I'm going to<LINE>explain how to make your<LINE>B-Daman move.<END2>}#63
-Now then, I'm going to<LINE>explain how to make your<LINE>B-Daman move.<END2>
+Bien, ahora te voy a decir<LINE>como puedes mover tu<LINE>B-Daman en el campo.<END2>
 |
 @15
 ;003BE13E{If you press the +Control<LINE>Pad Left, your B-Daman will<LINE>move to the left.<END2>}#73
-If you press the +Control<LINE>Pad Left, your B-Daman will<LINE>move to the left.<END2>
+Si pulsas la cruceta hacia<LINE>la izquierda, tu B-Daman se<LINE>moverá a la izquierda.<END2>
 |
 @16
 ;003BE186{If you press the +Control<LINE>Pad Right, your B-Daman<LINE>will move to the right.<END2>}#75
-If you press the +Control<LINE>Pad Right, your B-Daman<LINE>will move to the right.<END2>
+Si pulsas la cruceta hacia<LINE>la derecha, tu B-Daman se<LINE>moverá a la derecha.<END2>
 |
 @17
 ;003BE1D0{If you press the +Control<LINE>Pad Up, your B-Daman will<LINE>move forward a bit.<END2>}#73
-If you press the +Control<LINE>Pad Up, your B-Daman will<LINE>move forward a bit.<END2>
+Si pulsas la cruceta hacia<LINE>arriba, tu B-Daman se<LINE>moverá un poco hacia<LINE>adelante.<END2>
 |
 @18
 ;003BE218{If you press the R Button,<LINE>your B-Daman will tilt its<LINE>body to the right...<END2>}#76
-If you press the R Button,<LINE>your B-Daman will tilt its<LINE>body to the right...<END2>
+Si pulsas el botón R,<LINE>tu B-Daman inclinará su<LINE>cuerpo a la derecha...<END2>
 |
 @19
 ;003BE263{And if you press the L<LINE>Button, it will tilt its<LINE>body to the left...<END2>}#69
-And if you press the L<LINE>Button, it will tilt its<LINE>body to the left...<END2>
+Y si pulsas el botón L,<LINE>inclinará su cuerpo hacia<LINE>la izquierda...<END2>
 |
 @20
 ;003BE2A7{If you press the L and R<LINE>Buttons simultaneously,<LINE>it'll go back to its<LINE>original position.<END2>}#90
-If you press the L and R<LINE>Buttons simultaneously,<LINE>it'll go back to its<LINE>original position.<END2>
+Si pulsas los botones<LINE>L y R, tu B-Daman regresará<LINE>a su posición original.<END2>
 |
 @21
 ;003BE300{Okay, shall we practice<LINE>then?<END2>}#31
-Okay, shall we practice<LINE>then?<END2>
+Muy bien, vamos a practicar<LINE>un poco.<END2>
 |
 @22
 ;003BE31E{How's that? It's getting<LINE>interesting now, isn't it?<END2>}#53
-How's that? It's getting<LINE>interesting now, isn't it?<END2>
+¿Qué te parece?<LINE>Ahora sí se está poniendo<LINE>       interesante, ¿no?<END2>
 |
 @23
 ;003BE352{Alright, now I'll explain<LINE>how to charge your<LINE>       B-Daman.<END2>}#62
-Alright, now I'll explain<LINE>how to charge your<LINE>       B-Daman.<END2>
+ahora te enseñaré como<LINE>puedes recargar tu B-Daman.<END2>
 |
 @24
 ;003BE38F{If you move your B-Daman<LINE>over the B-Daballs on the<LINE>field,<WAIT> your B-Daman will<LINE>be automatically charged.<END2>}#104
-If you move your B-Daman<LINE>over the B-Daballs on the<LINE>field,<WAIT> your B-Daman will<LINE>be automatically charged.<END2>
+Si mueves tu B-Daman encima<LINE>de las B-Dabombas que están<LINE>por el campo de batalla,<WAIT><LINE>Tu B-Daman se cargará<LINE>automáticamente.<END2>
 |
 @25
 ;003BE3F6{This arrow tells you where<END2>}#28
-This arrow tells you where<END2>
+Estas flechas te indicarán<END2>
 |
 @26
 ;003BE411{<LINE>you can find the chargeable<LINE>B-Daballs.<END2>}#41
-<LINE>you can find the chargeable<LINE>B-Daballs.<END2>
+<LINE>donde puedes recargar tus<LINE>B-Dabombas.<END2>
 |
 @27
 ;003BE439{Alright, let's practice<LINE>again!<END2>}#32
-Alright, let's practice<LINE>again!<END2>
+Muy bien, ¡practiquemos<LINE>nuevamente!<END2>
 |
 @28
 ;003BE458{Now then, let's talk about<LINE>defense.<END2>}#37
-Now then, let's talk about<LINE>defense.<END2>
+Ahora, hablemos de la<LINE>defensa.<END2>
 |
 @29
 ;003BE47C{If you press the +Control<LINE>Pad Down, you'll be in<LINE>defense mode.<END2>}#64
-If you press the +Control<LINE>Pad Down, you'll be in<LINE>defense mode.<END2>
+Si pulsas la cruceta hacia<LINE>abajo, entrarás en el modo<LINE>defensa.<END2>
 |
 @30
 ;003BE4BB{When defending, you'll be<LINE>able to decrease the damage<LINE>you incur.<END2>}#66
-When defending, you'll be<LINE>able to decrease the damage<LINE>you incur.<END2>
+Mientras te defiendes todo<LINE>el daño que recibas se<LINE>reducirá.<END2>
 |
 @31
 ;003BE4FC{But, be careful. If you go<LINE>on the offensive while<LINE>defending,<WAIT> defense mode<LINE>will be disabled.<END2>}#94
-But, be careful. If you go<LINE>on the offensive while<LINE>defending,<WAIT> defense mode<LINE>will be disabled.<END2>
+Pero ten cuidado. Si pasas<LINE>a la ofensiva mientras te<LINE>defiendes,<WAIT> el modo de<LINE>defensa se desactivará.<END2>
 |
 @32
 ;003BE559{Now then, let's practice. <LINE>Defend yourself from the<LINE>B-Daballs being shot! <END2>}#76
-Now then, let's practice. <LINE>Defend yourself from the<LINE>B-Daballs being shot! <END2>
+Bien, hora de practicar.<LINE>¡Defiéndete de las<LINE>B-Dabombas de tu oponente!<END2><LINE>
 |
 @33
 ;003BE5A4{If you're successful<LINE>defending yourself,<END2>}#42
-If you're successful<LINE>defending yourself,<END2>
+Si logras defenderte con<LINE>éxito,<END2>
 |
 @34
 ;003BE5CD{you'll hear a unique sound<LINE>effect of the ball hitting!<END2>}#56
-you'll hear a unique sound<LINE>effect of the ball hitting!<END2>
+¡escucharás un efecto de<LINE>sonido único cuando la bola<LINE>       te golpee!<END2>
 |
 @35
 ;003BE604{The important thing is to<END2>}#27
-The important thing is to<END2>
+¡Lo importante es<END2>
 |
 @36
 ;003BE61E{get a sense of your<LINE>opponent's movements!<END2>}#43
-get a sense of your<LINE>opponent's movements!<END2>
+captar la idea de los<LINE>movimientos de tu oponente!<END2>
 |
 @37
 ;003BE648{Use defense mode well and<LINE>avoid getting attacked.<END2>}#51
-Use defense mode well and<LINE>avoid getting attacked.<END2>
+Usa bien el modo defensa<LINE>y evita que te ataquen.<END2>
 |
 @38
 ;003BE67A{You can't become a true<LINE>B-Daplayer if you just go<LINE>       on the offensive!<END2>}#76
-You can't become a true<LINE>B-Daplayer if you just go<LINE>       on the offensive!<END2>
+¡No puedes ser un gran<LINE>B-Dajugador si solo te<LINE>       dedicas a atacar!<END2>
 |
 @39
 ;003BE6C5{Aim, <WAIT>shoot, <WAIT>charge, <WAIT><LINE>dodge<WAIT> and defend.<END2>}#44
-Aim, <WAIT>shoot, <WAIT>charge, <WAIT><LINE>dodge<WAIT> and defend.<END2>
+Apunta, <WAIT>dispara, <WAIT>recarga, <WAIT><LINE>esquiva<WAIT> y defiéndete.<END2>
 |
 @40
 ;003BE6F0{You can't win if you lack<LINE>even one of those skills!<WAIT><LINE>       Remember that well.<END2>}#81
-You can't win if you lack<LINE>even one of those skills!<WAIT><LINE>       Remember that well.<END2>
+¡No podrás ganar si no<LINE>dominas las habilidades ya<LINE>       mencionadas!<WAIT><LINE>       Recuerdalo bien.<END2>
 |
 @41
 ;003BE740{By the way, are you<LINE>wondering where the shot<LINE>       B-Daballs go?<END2>}#67
-By the way, are you<LINE>wondering where the shot<LINE>       B-Daballs go?<END2>
+Por cierto ¿no te has<LINE>preguntado donde van tus<LINE>       B-Dabombas?<END2>
 |
 @42
 ;003BE782{I'll explain it.<END2>}#18
-I'll explain it.<END2>
+Te lo explico.<END2>
 |
 @43
 ;003BE793{In normal battles, any<LINE>B-Daballs that you shoot<LINE>will be kept on your<LINE>opponent's side for<LINE>charging.<END2>}#100
-In normal battles, any<LINE>B-Daballs that you shoot<LINE>will be kept on your<LINE>opponent's side for<LINE>charging.<END2>
+En las batallas normales<LINE>cualquier B-Dabomba que<LINE>dispares se quedará del<LINE>lado de tu oponente para<LINE>que él recargue.<END2>
 |
 @44
 ;003BE7F6{On the other hand, you get<0B>to keep the B-Daballs that<0B>your opponent shoots.<END2>}#77
-On the other hand, you get<0B>to keep the B-Daballs that<0B>your opponent shoots.<END2>
+Por otro lado, te quedas<0B>con los B-Dabombas que<0B>lanza tu oponente.<END2>
 |
 @45
 ;003BE842{And, if you hit the<LINE>B-Daballs on your<LINE>opponent's side, <LINE>you can steal them and<LINE>charge them!<END2>}#93
-And, if you hit the<LINE>B-Daballs on your<LINE>opponent's side, <LINE>you can steal them and<LINE>charge them!<END2>
+Y, si le das a las<LINE>B-Dabombas del lado de tu<LINE>oponente, ¡puedes<LINE>robárselas y recargarlas!<END2><LINE>
 |
 @46
 ;003BE89E{Of course, the same goes<LINE>for your opponent.<END2>}#45
-Of course, the same goes<LINE>for your opponent.<END2>
+Lo mismo se aplica para<LINE>tu oponente.<END2>
 |
 @47
 ;003BE8CA{You will learn the<LINE>importance of this rule<LINE>the more you continue<LINE>B-Dabattling.<END2>}#80
-You will learn the<LINE>importance of this rule<LINE>the more you continue<LINE>B-Dabattling.<END2>
+Cuanto más sigas jugando<LINE>te darás cuenta de la<LINE>importancia de esta regla.<END2><LINE>
 |
 @48
 ;003BE919{Aim and shoot at the <LINE>bottom of my statue.<END2>}#44
-Aim and shoot at the <LINE>bottom of my statue.<END2>
+Apunta y dispara a la<LINE>parte inferior de mi estatua.<END2>
 |
 @49
 ;003BE944{Okay now, it's time to<LINE>explain Direct Hit Battle.<END2>}#51
-Okay now, it's time to<LINE>explain Direct Hit Battle.<END2>
+Bien, es hora de que te<LINE>explique las Batallas de<LINE>       Golpe Directo.<END2>
 |
 @50
 ;003BE976{We call it “DHB” for short!<END2>}#29
-We call it “DHB” for short!<END2>
+¡Las llamamos “BGD” para<LINE>ser exactos!<END2>
 |
 @51
 ;003BE992{This is your opponent's<LINE>B-Daman.<END2>}#34
-This is your opponent's<LINE>B-Daman.<END2>
+Este es el B-Daman de tu<LINE>oponente.<END2>
 |
 @52
 ;003BE9B3{In DHB, you and your<LINE>opponent shoot at each<LINE>other,<WAIT> facing the other<LINE>at full strength!<WAIT><LINE>Direct Hit Battle requires<LINE>a great amount of<LINE>B-Daspirit!<END2>}#146
-In DHB, you and your<LINE>opponent shoot at each<LINE>other,<WAIT> facing the other<LINE>at full strength!<WAIT><LINE>Direct Hit Battle requires<LINE>a great amount of<LINE>B-Daspirit!<END2>
+En BGD, tu y el oponente<LINE>se disparan el uno al otro,<LINE>¡enfrentándose<WAIT> cara a cara<LINE>con toda sus fuerzas!<WAIT><LINE>¡La Batalla de Golpe<LINE>Directo requieren de una<LINE>gran dosis de B-Daspíritu!<END2>
 |
 @53
 ;003BEA44{If you aim at the center of<LINE>the B-Daman's body,<LINE>your attack will be more<LINE>effective.<END2>}#85
-If you aim at the center of<LINE>the B-Daman's body,<LINE>your attack will be more<LINE>effective.<END2>
+Si apuntas al centro de<LINE>el cuerpo del B-Daman,<LINE>tu ataque será más<LINE>efectivo.<END2>
 |
 @54
 ;003BEA98{Both of your health levels<LINE>will be shown on an HP<LINE>meter.<END2>}#58
-Both of your health levels<LINE>will be shown on an HP<LINE>meter.<END2>
+Ambos tendrán una barra<LINE>de vida que se mostrará<LINE>en la pantalla.<END2>
 |
 @55
 ;003BEAD1{This is your HP.<END2>}#18
-This is your HP.<END2>
+Esta es tu barra de vida.<END2>
 |
 @56
 ;003BEAE2{And, this is your<LINE>opponent's HP meter.<END2>}#40
-And, this is your<LINE>opponent's HP meter.<END2>
+Y, esta es la barra de<LINE>vida de tu oponente.<END2>
 |
 @57
 ;003BEB09{This is the time limit.<END2>}#25
-This is the time limit.<END2>
+Este es el tiempo límite.<END2>
 |
 @58
 ;003BEB21{When it reaches 0, the game<LINE>will be decided based on<LINE>each other's HP.<END2>}#71
-When it reaches 0, the game<LINE>will be decided based on<LINE>each other's HP.<END2>
+Cuando llegue a 0, el juego<LINE>se decidirá en función de<LINE>los puntos de vida de cada<LINE>uno.<END2>
 |
 @59
 ;003BEB67{The one who has more HP<0B>wins. <END2><END><END>}#32
-The one who has more HP<0B>wins. <END2><END><END>
+Gana quien tenga más puntos<LINE>de vida. <END2><END><END>
 |
 @60
 ;003BEB86{And finally, I'll explain<LINE>how to use special attacks!<END2>}#57
-And finally, I'll explain<LINE>how to use special attacks!<END2>
+Por último, ¡te explicaré<LINE>cómo usar los ataques<LINE>       especiales!<END2>
 |
 @61
 ;003BEBBE{Some B-Daman parts have<LINE>special powers.<END2>}#41
-Some B-Daman parts have<LINE>special powers.<END2>
+Algunas piezas de los<LINE>B-Daman tienen poderes<LINE>       especiales.<END2>
 |
 @62
 ;003BEBE6{You'll be able to use new<LINE>special attacks by<END2>}#46
-You'll be able to use new<LINE>special attacks by<END2>
+¡Podrás usar nuevos<LINE>ataques especiales al<END2>
 |
 @63
 ;003BEC13{equipping those kinds<LINE>of parts!<END2>}#33
-equipping those kinds<LINE>of parts!<END2>
+equipar ese tipo<LINE>de piezas!<END2>
 |
 @64
 ;003BEC33{And, there is another<LINE>important thing you need<LINE>       in order to use all<LINE>       these techniques...<END2>}#102
-And, there is another<LINE>important thing you need<LINE>       in order to use all<LINE>       these techniques...<END2>
+Ah, hay una cosa que debes<LINE>saber para poder usar todas<LINE>       las técnicas.<END2>       
 |
 @65
 ;003BEC98{You need lots of <LINE>B-Daspirit!<END2>}#31
-You need lots of <LINE>B-Daspirit!<END2>
+¡Necesitaras un montón de<LINE>B-Daspíritu!<END2>
 |
 @66
 ;003BECB6{This is the B-Daspirit<LINE>meter.<END2>}#31
-This is the B-Daspirit<LINE>meter.<END2>
+Este es tu medidor de<LINE>B-Daspíritu.<END2>
 |
 @67
 ;003BECD4{Your B-Daspirit increases<LINE>when you hit your<LINE>opponent's B-Daman<LINE>or the B-Daballs on<LINE>their side.<END2>}#96
-Your B-Daspirit increases<LINE>when you hit your<LINE>opponent's B-Daman<LINE>or the B-Daballs on<LINE>their side.<END2>
+Tu B-Daspiritu aumentará<LINE>cuando ataques al B-Daman<LINE>de tu oponente o a las<LINE>B-Dabombas que están a su<LINE>lado.<END2>
 |
 @68
 ;003BED33{When the meter fills up,<END2>}#26
-When the meter fills up,<END2>
+Cuando el medidor se llene,<END2>
 |
 @69
 ;003BED4C{<0B>your B-Daspirit goes up by<LINE>one level.<END2>}#40
-<0B>your B-Daspirit goes up by<LINE>one level.<END2>
+<0B>tu B-Dasíritu subirá de<LINE>nivel.<END2>
 |
 @70
 ;003BED73{You can only go up to<LINE>level 1 for now, but as <LINE>you brush up your skills,<WAIT><LINE>you'll be able to go <0B>higher.<END2>}#105
-You can only go up to<LINE>level 1 for now, but as <LINE>you brush up your skills,<WAIT><LINE>you'll be able to go <0B>higher.<END2>
+Por ahora solo subirás al<LINE>nivel 1 pero cuando vayas<LINE>mejorando tus habilidades<WAIT><LINE>podrás subir de nivel<0B>más alto.<END2>
 |
 @71
 ;003BEDDB{And, depending on which<LINE>special attack you want to<LINE>use, <WAIT>you need to have<LINE>a certain number of<LINE>B-Daballs and level<LINE>of B-Daspirit.<END2>}#130
-And, depending on which<LINE>special attack you want to<LINE>use, <WAIT>you need to have<LINE>a certain number of<LINE>B-Daballs and level<LINE>of B-Daspirit.<END2>
+Y, dependiendo del ataque<LINE>especial que puedas usar<LINE>necesitarás una cierta<WAIT><LINE>cantidad de B-Dabombas y<LINE>cierto nivel de<LINE>B-Daspíritu.<END2>
 |
 @72
 ;003BEE5C{When you meet all these<LINE>conditions...<END2>}#39
-When you meet all these<LINE>conditions...<END2>
+Si logras cumplir con todas<LINE>esas condiciones.<END2>
 |
 @73
 ;003BEE82{Look at this!<END2>}#15
-Look at this!<END2>
+¡Observa esto!<END2>
 |
 @74
 ;003BEE90{<0B>This mark will appear on<LINE>the screen.<END2>}#39
-<0B>This mark will appear on<LINE>the screen.<END2>
+<0B>Esta marca te aparecera<LINE>en la pantalla.<END2>
 |
 @75
 ;003BEEB6{This is a sign indicating<0B>that you can initiate a<0B>special attack by pressing<WAIT><LINE>the +Control Pad in the<0B>direction denoted by the<0B>red triangle.<END2>}#142
-This is a sign indicating<0B>that you can initiate a<0B>special attack by pressing<WAIT><LINE>the +Control Pad in the<0B>direction denoted by the<0B>red triangle.<END2>
+Esta señal te indica que<0B>puedes iniciar un ataque<0B>especial pulsando la<WAIT><LINE>cruceta en la dirección<0B>que señala el triangulo<0B>rojo.<END2>
 |
 @76
 ;003BEF43{When this mark is on the<0B>screen, simultaneously<0B>press the B Button and<WAIT><LINE>the +Control Pad in the<0B>direction noted to use<0B>the special attack!<END2>}#140
-When this mark is on the<0B>screen, simultaneously<0B>press the B Button and<WAIT><LINE>the +Control Pad in the<0B>direction noted to use<0B>the special attack!<END2>
+¡Cuando aparezca la marca<0B>en la pantalla pulsa el<0B>botón B y la cruceta en la<WAIT><LINE>dirección indicada para<0B>que puedas usar el ataque<0B>especial!<END2>
 |
 @77
 ;003BEFCE{This is a really good<0B>trick to know.<END2>}#38
-This is a really good<0B>trick to know.<END2>
+Es un truco muy bueno que<0B>vale la pena conocer.<END2>
 |
 @78
 ;003BEFF3{It should be easy enough<LINE>if you remember to first<LINE>hold down the B Button,<LINE>then press the +Control<0B>Pad.<END2>}#104
-It should be easy enough<LINE>if you remember to first<LINE>hold down the B Button,<LINE>then press the +Control<0B>Pad.<END2>
+Esto deberia ser muy facil<LINE>si te acuerdas de pulsar<LINE>primero el botón B y luego<LINE>pulsar la cruceta<0B>direccional.<END2>
 |
 @79
 ;003BF05A{Great, let's practice now!<END2>}#28
-Great, let's practice now!<END2>
+¡Genial, echemos una       practica!<END2>
 |
 @80
 ;003BF075{You can change the settings<LINE>for special attacks by<END2>}#52
-You can change the settings<LINE>for special attacks by<END2>
+Puedes cambiar los ajustes<LINE>de los ataques elijiendo el<END2>
 |
 @81
 ;003BF0A8{selecting the “Special<LINE>Attacks” icon in the<LINE>       tool box.<END2>}#62
-selecting the “Special<LINE>Attacks” icon in the<LINE>       tool box.<END2>
+icono  “Ataques especiales”<LINE>lo haces en la caja de<LINE>         herramientas.<END2>
 |
 @82
 ;003BF0E5{Nothing is more important<LINE>to a B-Daman than<LINE>       customizing!<END2>}#65
-Nothing is more important<LINE>to a B-Daman than<LINE>       customizing!<END2>
+¡No hay nada mas importante<LINE>para un B-Daman es<LINE>       personalizar!<END2>
 |
 @83
 ;003BF125{Become a master of<LINE>customization!<END2>}#35
-Become a master of<LINE>customization!<END2>
+¡Vuelvete en un maestro de<LINE>la personalización!<END2>
 |
 @84
 ;003BF147{Those are all the basic<LINE>instructions for B-Daman.<END2>}#51
-Those are all the basic<LINE>instructions for B-Daman.<END2>
+Esa es toda la explicación<LINE>basica para tu B-Daman.<END2>
 |
 @85
 ;003BF179{It took a while, but it's<LINE>all very important.<END2>}#47
-It took a while, but it's<LINE>all very important.<END2>
+Se que me tomó un rato pero<LINE>esto es muy importante.<END2>
 |
 @86
 ;003BF1A7{Do your very best to<LINE>remember everything I said.<END2>}#50
-Do your very best to<LINE>remember everything I said.<END2>
+Espero que recuerdes todo<LINE>lo que te dije.<END2>
 |
 @87
 ;003BF1D8{Well, just to make sure...<END2><END>}#28
-Well, just to make sure...<END2><END>
+Te deseo mucha suerte.<END2><END>
 |
 @88
 ;003BF1F3{Finally!<END2>}#11
-Finally!<END2>
+¡Finalmente!<END2>
 |
 @89
 ;003BF1FD{It's time to<LINE>explain the Strike Shot!<END2>}#39
-It's time to<LINE>explain the Strike Shot!<END2>
+¡Es hora de explicar<LINE>el Strike Shot!<END2>
 |
 @90
 ;003BF223{This part.<END2>}#12
-This part.<END2>
+En esta parte.<END2>
 |
 @91
 ;003BF22E{<LINE>You've been wondering about<LINE>this part, aren'tcha?<END2>}#52
-<LINE>You've been wondering about<LINE>this part, aren'tcha?<END2>
+<LINE>¿Te has preguntado para<LINE>que sirve verdad?<END2>
 |
 @92
 ;003BF261{Your equipped Strike Shot<LINE>is shown here.<END2>}#42
-Your equipped Strike Shot<LINE>is shown here.<END2>
+Aqui se muestra el<LINE>Strike Shot equipado.<END2>
 |
 @93
 ;003BF28A{Well now, I'll tell you how<LINE>to fire a Strike Shot.<END2>}#52
-Well now, I'll tell you how<LINE>to fire a Strike Shot.<END2>
+Bien, ahora te dire como<LINE>disparar un Strike Shot.<END2>
 |
 @94
 ;003BF2BD{If you hold down the A<LINE>Button, the sight will<LINE>start spinning and<LINE>change color.<END2>}#80
-If you hold down the A<LINE>Button, the sight will<LINE>start spinning and<LINE>change color.<END2>
+Si mantienes el boton A<LINE>la mira de tu B-Daman<LINE>comenzara a girar y<LINE>cambiar de color.<END2>
 |
 @95
 ;003BF30C{When the sight turns red,<LINE>that means it's ready.<END2>}#50
-When the sight turns red,<LINE>that means it's ready.<END2>
+Cuando se ponga en rojo,<LINE>significa que tienes que.<END2>
 |
 @96
 ;003BF33D{Release the A Button, and<LINE>the Strike Shot will be<LINE>fired!<END2>}#58
-Release the A Button, and<LINE>the Strike Shot will be<LINE>fired!<END2>
+¡Soltar, el boton A y<LINE>el Strike Shot se<LINE>disparara!<END2>
 |
 @97
 ;003BF376{Alright then, now you can<LINE>practice. Fire away!<END2>}#48
-Alright then, now you can<LINE>practice. Fire away!<END2>
+¡Muy bien, ya es hora de<LINE>practicar. dale con todo!<END2>
 |
 @98
 ;003BF3A5{Did you notice that the<LINE>Strike Shot mark turned<END2>}#49
-Did you notice that the<LINE>Strike Shot mark turned<END2>
+¿Te distes cuenta que la<LINE>marca del Strike Shot<END2>
 |
 @99
 ;003BF3D5{blue after the Strike Shot<LINE>was fired?<END2>}#39
-blue after the Strike Shot<LINE>was fired?<END2>
+se volvio de color azul<LINE>cuando lo disparaste?<END2>
 |
 @100
 ;003BF3FB{When this happens, it means<LINE>that you can't use the<END2>}#52
-When this happens, it means<LINE>that you can't use the<END2>
+Cuando esto pasa,<LINE>significa que ya no puedes<END2>
 |
 @101
 ;003BF42E{Strike Shot anymore in<LINE>this round.<END2>}#36
-Strike Shot anymore in<LINE>this round.<END2>
+usar el Strike Shot<LINE>en esta ronda.<END2>
 |
 @102
 ;003BF451{As you can see, Strike<LINE>Shots are a very precious<LINE>       resource.<END2>}#67
-As you can see, Strike<LINE>Shots are a very precious<LINE>       resource.<END2>
+Como puedes ver, los<LINE>Strike Shots son un recurso<LINE>       muy valioso.<END2>
 |
 @103
 ;003BF493{Don't make a mistake and<LINE>use it at the wrong time!<END2>}#52
-Don't make a mistake and<LINE>use it at the wrong time!<END2>
+¡No cometas el error de<LINE>usarlo en un mal momento!<END2>
 |
 @104
 ;003BF4C6{Now, I'll tell you some<LINE>great, secret information!<END2>}#52
-Now, I'll tell you some<LINE>great, secret information!<END2>
+¡Ahora, te voy a decir<LINE>algo genial!<END2>
 |
 @105
 ;003BF4F9{In the B-Daworld, I've<LINE>heard that there are<END2>}#45
-In the B-Daworld, I've<LINE>heard that there are<END2>
+En el B-Damundo, escuche<LINE>que existen<END2>
 |
 @106
 ;003BF525{attacks that are even<LINE>greater than Special<LINE>       Attacks.<END2>}#60
-attacks that are even<LINE>greater than Special<LINE>       Attacks.<END2>
+ataques que son más<LINE>mas poderosos que los<LINE>       Ataques Especiales.<END2>
 |
 @107
 ;003BF560{They are called Super<LINE>Special Attacks.<END2>}#40
-They are called Super<LINE>Special Attacks.<END2>
+Se llaman Super Ataques<LINE>Especiales.<END2>
 |
 @108
 ;003BF587{Hmm, how to use them... <WAIT><END2>}#27
-Hmm, how to use them... <WAIT><END2>
+Mmm, como puedes usarlos.<WAIT><END2>
 |
 @109
 ;003BF5A1{Well, you've gotta find<0B>that out all by yourself.<END2>}#51
-Well, you've gotta find<0B>that out all by yourself.<END2>
+Bueno, eso tendras que<0B>descubrirlo por tu cuenta.<END2>
 |
 @110
 ;003BF5D3{Okay, that's all there is<LINE>to say.<END2>}#35
-Okay, that's all there is<LINE>to say.<END2>
+Bien, eso es todo lo que<LINE>voy a decir.<END2>
 |
 @111
 ;003BF5F5{I'm sure you'll find that<LINE>out if you have a good<LINE>       understanding<END2>}#71
-I'm sure you'll find that<LINE>out if you have a good<LINE>       understanding<END2>
+Estoy seguro que lo vas<LINE>a descubrir si tienes buena<LINE>       compresión<END2>
 |
 @112
 ;003BF63B{of your B-Daman and if<LINE>you have enough B-Daspirit!<END2><END><END>}#52
-of your B-Daman and if<LINE>you have enough B-Daspirit!<END2><END><END>
+de tu B-Daman si tu cuentas<LINE>¡con mucho B-Daespiritu!<END2><END><END>
 |
 @113
 ;003BF66E{<END><END>Now, let me explain about<LINE>Battle Shoot here.<END2>}#48

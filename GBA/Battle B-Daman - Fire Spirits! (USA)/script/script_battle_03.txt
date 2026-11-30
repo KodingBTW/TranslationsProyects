@@ -336,27 +336,27 @@ with Yamato.<END>
 |
 @85
 ;00404324{The three cats who are<END>}#24
-The three cats who are<END>
+Los tres gatos que siempre<END>
 |
 @86
 ;0040433B{always with B-DaMage.<END>}#23
-always with B-DaMage.<END>
+están con B-DaMage.<END>
 |
 @87
 ;00404351{They're good at reminding<END>}#27
-They're good at reminding<END>
+Son buenos en recordarle<END>
 |
 @88
 ;0040436B{B-DaMage to stick to the<END>}#26
-B-DaMage to stick to the<END>
+a B-DaMage para que este<END>
 |
 @89
 ;00404384{story when he starts<END>}#22
-story when he starts<END>
+firme a la historia cuando<END>
 |
 @90
 ;00404399{getting off track.<END>}#20
-getting off track.<END>
+suele derviarse del tema.<END>
 |
 @91
 ;004043AC{A mysterious B-Daplayer<END>}#25
@@ -404,19 +404,19 @@ B-Daman.<END>
 |
 @102
 ;0040448E{The Overseer of the<END>}#21
-The Overseer of the<END>
+Es la supervisora del<END>
 |
 @103
 ;004044A2{B-Daworld. Really<END>}#19
-B-Daworld. Really<END>
+B-Damundo tiene un aspecto<END>
 |
 @104
 ;004044B4{cute-looking but has<END>}#22
-cute-looking but has<END>
+bastante lindo pero posee<END>
 |
 @105
 ;004044C9{unexpectedly great power.<END>}#27
-unexpectedly great power.<END>
+un poder sorprendente.<END>
 |
 @106
 ;004044E3{Gray's little sister.<END>}#23
@@ -452,27 +452,27 @@ She owns the Garnet Wind!<END>
 |
 @114
 ;004045A4{Yamato's foster mother.<END>}#25
-Yamato's foster mother.<END>
+La madre adoptiva de YMT<END>
 |
 @115
 ;004045BC{She's very positive and<END>}#25
-She's very positive and<END>
+Ella es muy positiva y<END>
 |
 @116
 ;004045D4{strong-minded, so she<END>}#23
-strong-minded, so she<END>
+tiene un caracter fuerte<END>
 |
 @117
 ;004045EA{really dislikes<END>}#17
-really dislikes<END>
+¡no le gusta para nada la<END>
 |
 @118
 ;004045FA{indecisiveness! She's also<END>}#28
-indecisiveness! She's also<END>
+indecision! ¡Ademas ella<END>
 |
 @119
 ;00404615{an excellent cook!<END>}#20
-an excellent cook!<END>
+es excelente en la cocina!<END>
 |
 @120
 ;00404628{He's known as the<END>}#19
@@ -528,19 +528,19 @@ master.<END>
 |
 @133
 ;004046ED{A black tomcat owned by<END>}#25
-A black tomcat owned by<END>
+Un gato negro que es el<END>
 |
 @134
 ;00404705{Yamato. It's best friends<END>}#27
-Yamato. It's best friends<END>
+mejor amigo de Yamato el<END>
 |
 @135
 ;0040471F{with Yamato, and they're<END>}#26
-with Yamato, and they're<END>
+siempre esta al lado de<END>
 |
 @136
 ;00404738{always together.<END>}#18
-always together.<END>
+Yamato son inseparables.<END>
 |
 @137
 ;00404749{One of four bosses of the<END>}#27
@@ -828,11 +828,11 @@ Tommi<END>
 |
 @208
 ;00404BEE{Meowmigos<END>}#11
-Miaumigos<END>
+Meowmigos<END>
 |
 @209
 ;00404BF8{Meowmigos<END>}#11
-Miaumigos<END>
+Meowmigos<END>
 |
 @210
 ;00404C02{Gunnos<END>}#8

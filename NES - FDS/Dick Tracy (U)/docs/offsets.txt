@@ -1,0 +1,15 @@
+ROM MAP
+$10 header include
+
+charmap $4011-$4040
+text size pointer 1 byte = $4041-$40E1
+text $40E2-$4E29  size=$D48 (3400)
+
+text position map = $1D546
+
+RAM MAP
+
+$0740 = 
+$0741 =
+$0743 = LENGTH STRING DETECT $20
+$0744 = DECOMPRESOR BUFFER

@@ -44,5 +44,5 @@ Atrás<LINE><END>
 |
 @12
 ;003BDE2D{Do you want to hear the<LINE>instructions again?<LINE>        No    Yes<END>}#63
-¿Quieres escuchar las<LINE>instrucciones nuevamente?<LINE>        Sí    No<END>
+¿Quieres escuchar las<LINE>instrucciones nuevamente?<LINE>        No    Sí<END>
 |

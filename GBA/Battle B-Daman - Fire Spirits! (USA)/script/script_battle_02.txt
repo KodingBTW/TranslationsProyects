@@ -1,142 +1,142 @@
 @1
 ;003FCE68{Fire is produced by air<END>}#24
-Fire is produced by air<END>
+¡El fuego se produce gracias al aire<END>
 |
 @2
 ;003FCE80{friction, and it wraps<END>}#24
-friction, and it wraps<END>
+fricción, y se envuelve<END>
 |
 @3
 ;003FCE97{around the B-Daball!<END>}#22
-around the B-Daball!<END>
+alrededor de la B-Daesfera!<END>
 |
 @4
 ;003FCEAC{Only Yamato can use this<END>}#26
-Only Yamato can use this<END>
+¡Sólo Yamato puede usar este<END>
 |
 @5
 ;003FCEC5{special shot!<END>}#15
-special shot!<END>
+disparo especial!<END>
 |
 @6
 ;003FCED3{The B-Daball wrapped with<END>}#27
-The B-Daball wrapped with<END>
+La B-Daesfera se envuelve en<END>
 |
 @7
 ;003FCEED{fire explodes as it<END>}#21
-fire explodes as it<END>
+fuego y estalla al<END>
 |
 @8
 ;003FCF01{zigzags and charges at<END>}#24
-zigzags and charges at<END>
+al hacer diagonal y se<END>
 |
 @9
 ;003FCF18{your opponent!<END>}#16
-your opponent!<END>
+abalanza sobre el oponente.<END>
 |
 @10
 ;003FCF27{The intense power of its<END>}#26
-The intense power of its<END>
+La intensa potencia de<END>
 |
 @11
 ;003FCF40{fire overwhelms your<END>}#22
-fire overwhelms your<END>
+fuego abruma a tu<END>
 |
 @12
 ;003FCF55{opponent!<END>}#11
-opponent!<END>
+oponente.<END>
 |
 @13
 ;003FCF5F{The B-Daball moves in a<END>}#25
-The B-Daball moves in a<END>
+La B-Daesfera se mueve en<END>
 |
 @14
 ;003FCF77{half-circular motion as it<END>}#28
-half-circular motion as it<END>
+movimiento semicircular mientras<END>
 |
 @15
 ;003FCF92{rolls due to the<END>}#18
-rolls due to the<END>
+se produce debido a la<END>
 |
 @16
 ;003FCFA3{propulsive force of wind<END>}#26
-propulsive force of wind<END>
+fuerza motriz del viento<END>
 |
 @17
 ;003FCFBC{from the Fire Wings!<END>}#22
-from the Fire Wings!<END>
+de las alas de fuego.<END>
 |
 @18
 ;003FCFD1{The wind friction causes a<END>}#28
-The wind friction causes a<END>
+¡La resistencia al viento provoca<END>
 |
 @19
 ;003FCFEC{big explosion which<END>}#21
-big explosion which<END>
+una gran explosión que<END>
 |
 @20
 ;003FD000{attacks your opponent!<END>}#24
-attacks your opponent!<END>
+ataca a tu oponente!<END>
 |
 @21
 ;003FD017{The B-Daball wrapped with<END>}#27
-The B-Daball wrapped with<END>
+¡La B-Daesfera se envuelve en<END>
 |
 @22
 ;003FD031{burning, hot flames spins<END>}#27
-burning, hot flames spins<END>
+llamas que arden y giran<END>
 |
 @23
 ;003FD04B{and assaults your opponent!<END>}#29
-and assaults your opponent!<END>
+y atacan a tu oponente!<END>
 |
 @24
 ;003FD067{This special attack is<END>}#24
-This special attack is<END>
+Este ataque especial es<END>
 |
 @25
 ;003FD07E{produced by Gray's<END>}#20
-produced by Gray's<END>
+producido por el<END>
 |
 @26
 ;003FD091{B-Daspirit. His B-Daspirit<END>}#28
-B-Daspirit. His B-Daspirit<END>
+B-Daspíritu de Gray. Su B-Daspíritu<END>
 |
 @27
 ;003FD0AC{generates powerful wind<END>}#25
-generates powerful wind<END>
+genera un viento muy fuerte<END>
 |
 @28
 ;003FD0C4{and makes the B-Daball<END>}#24
-and makes the B-Daball<END>
+y crea la B-Daesfera<END>
 |
 @29
 ;003FD0DB{spin!<END>}#7
-spin!<END>
+giratoria.<END>
 |
 @30
 ;003FD0E1{The killer tornado makes<END>}#26
-The killer tornado makes<END>
+¡El tornado devastador provoca<END>
 |
 @31
 ;003FD0FA{the B-Daball spin and roll<END>}#28
-the B-Daball spin and roll<END>
+el giro y rodada de la B-Daesfera<END>
 |
 @32
 ;003FD115{around all over the field!<END>}#28
-around all over the field!<END>
+por todo el campo!<END>
 |
 @33
 ;003FD130{The super rapid-fire deals<END>}#28
-The super rapid-fire deals<END>
+¡El fuego super rápido lanza<END>
 |
 @34
 ;003FD14B{a shower of blasts to your<END>}#28
-a shower of blasts to your<END>
+una lluvia de explosiones<END>
 |
 @35
 ;003FD166{opponent!<END>}#11
-opponent!<END>
+sobre tu oponente!<END>
 |
 @36
 ;003FD170{<END>}#2
@@ -144,91 +144,91 @@ opponent!<END>
 |
 @37
 ;003FD171{This special attack allows<END>}#28
-This special attack allows<END>
+¡Este ataque especial permite<END>
 |
 @38
 ;003FD18C{you to collect the<END>}#20
-you to collect the<END>
+que recojas las<END>
 |
 @39
 ;003FD19F{B-Daballs in your zone<END>}#24
-B-Daballs in your zone<END>
+B-Daesferas de la zona<END>
 |
 @40
 ;003FD1B6{automatically!<END>}#16
-automatically!<END>
+automáticamente!<END>
 |
 @41
 ;003FD1C5{The high-speed B-Daball<END>}#25
-The high-speed B-Daball<END>
+¡La alta velocidad de la B-Daesfera<END>
 |
 @42
 ;003FD1DD{wrapped with flames heads<END>}#27
-wrapped with flames heads<END>
+cubierta en llamas por todas partes<END>
 |
 @43
 ;003FD1F7{directly toward your<END>}#22
-directly toward your<END>
+directamente hacia<END>
 |
 @44
 ;003FD20C{opponent!<END>}#11
-opponent!<END>
+tu oponente!<END>
 |
 @45
 ;003FD216{The intense sparks caused<END>}#27
-The intense sparks caused<END>
+¡Las chispas intensas provocan<END>
 |
 @46
 ;003FD230{by the zigzag motion<END>}#22
-by the zigzag motion<END>
+mediante movimiento diagonal<END>
 |
 @47
 ;003FD245{charge at your opponent,<END>}#26
-charge at your opponent,<END>
+lanzarte contra tu rival,<END>
 |
 @48
 ;003FD25E{raising a big cloud of<END>}#24
-raising a big cloud of<END>
+levantando una gran nube<END>
 |
 @49
 ;003FD275{dust!<END>}#7
-dust!<END>
+de polvo!<END>
 |
 @50
 ;003FD27B{The earth's aura will turn<END>}#28
-The earth's aura will turn<END>
+¡El aura de la tierra cambiará<END>
 |
 @51
 ;003FD296{into a howling twister and<END>}#28
-into a howling twister and<END>
+en un torbellino rugiente y<END>
 |
 @52
 ;003FD2B1{charge straight at your<END>}#25
-charge straight at your<END>
+lanzarse a toda velocidad<END>
 |
 @53
 ;003FD2C9{opponent!<END>}#11
-opponent!<END>
+sobre tu oponente!<END>
 |
 @54
 ;003FD2D3{It assaults your opponent<END>}#27
-It assaults your opponent<END>
+¡Ataca a tu rival<END>
 |
 @55
 ;003FD2ED{by hiding the B-Daball's<END>}#26
-by hiding the B-Daball's<END>
+ocultando la B-Daesfera<END>
 |
 @56
 ;003FD306{trajectory in a flurry of<END>}#27
-trajectory in a flurry of<END>
+de la trayectoria en medio de una ráfaga<END>
 |
 @57
 ;003FD320{blowing leaves! This is<END>}#25
-blowing leaves! This is<END>
+de hojas volando! ¡Esta es<END>
 |
 @58
 ;003FD338{Terry's special attack!<END>}#25
-Terry's special attack!<END>
+el ataque especial de Terry!<END>
 |
 @59
 ;003FD350{<END>}#2
@@ -236,39 +236,39 @@ Terry's special attack!<END>
 |
 @60
 ;003FD351{This special attack allows<END>}#28
-This special attack allows<END>
+Este ataque especial permite<END>
 |
 @61
 ;003FD36C{you to collect the<END>}#20
-you to collect the<END>
+que recojas las<END>
 |
 @62
 ;003FD37F{B-Daballs in your zone<END>}#24
-B-Daballs in your zone<END>
+B-Daesferas de la zona<END>
 |
 @63
 ;003FD396{automatically!<END>}#16
-automatically!<END>
+automáticamente!<END>
 |
 @64
 ;003FD3A5{This shot was inspired by<END>}#27
-This shot was inspired by<END>
+¡Este disparo se inspiró<END>
 |
 @65
 ;003FD3BF{the quick movement of<END>}#23
-the quick movement of<END>
+el movimiento rápido de<END>
 |
 @66
 ;003FD3D5{swallows. It attacks by<END>}#25
-swallows. It attacks by<END>
+gorriones. Ataca mediante<END>
 |
 @67
 ;003FD3ED{hiding itself, which<END>}#22
-hiding itself, which<END>
+ocúltandose, lo cuál<END>
 |
 @68
 ;003FD402{confuses your opponent!<END>}#25
-confuses your opponent!<END>
+confunde a tu oponente!<END>
 |
 @69
 ;003FD41A{<END>}#2
@@ -276,47 +276,47 @@ confuses your opponent!<END>
 |
 @70
 ;003FD41B{This special attack allows<END>}#28
-This special attack allows<END>
+Este ataque especial permite<END>
 |
 @71
 ;003FD436{you to collect the<END>}#20
-you to collect the<END>
+que recojas las<END>
 |
 @72
 ;003FD449{B-Daballs in your zone<END>}#24
-B-Daballs in your zone<END>
+B-Daesferas de la zona<END>
 |
 @73
 ;003FD460{automatically!<END>}#16
-automatically!<END>
+automáticamente!<END>
 |
 @74
 ;003FD46F{This rapid-fire shot<END>}#22
-This rapid-fire shot<END>
+¡Este disparo rápido<END>
 |
 @75
 ;003FD484{offers a level of<END>}#19
-offers a level of<END>
+ofrece un nivel de<END>
 |
 @76
 ;003FD496{precision that can even<END>}#25
-precision that can even<END>
+precisión que puede<END>
 |
 @77
 ;003FD4AE{take aim at the eye of a<END>}#26
-take aim at the eye of a<END>
+apuntar al ojo de una<END>
 |
 @78
 ;003FD4C7{needle! It attacks your<END>}#25
-needle! It attacks your<END>
+aguja! A su vez ataca<END>
 |
 @79
 ;003FD4DF{opponent directly! Take<END>}#25
-opponent directly! Take<END>
+al rival directamente! Y<END>
 |
 @80
 ;003FD4F7{aim with amazing accuracy.<END>}#28
-aim with amazing accuracy.<END>
+apunta con precisión asombrosa.<END>
 |
 @81
 ;003FD512{<END>}#2
@@ -324,407 +324,407 @@ aim with amazing accuracy.<END>
 |
 @82
 ;003FD513{This special attack allows<END>}#28
-This special attack allows<END>
+¡Este ataque especial permite<END>
 |
 @83
 ;003FD52E{you to collect the<END>}#20
-you to collect the<END>
+que recojas las<END>
 |
 @84
 ;003FD541{B-Daballs in your zone<END>}#24
-B-Daballs in your zone<END>
+B-Daesferas de la zona<END>
 |
 @85
 ;003FD558{automatically!<END>}#16
-automatically!<END>
+automáticamente!<END>
 |
 @86
 ;003FD567{This special effect allows<END>}#28
-This special effect allows<END>
+¡Este efecto especial permite<END>
 |
 @87
 ;003FD582{B-Daspirit to turn itself<END>}#27
-B-Daspirit to turn itself<END>
+que elB-Daespíritu de un giro <END>
 |
 @88
 ;003FD59C{into wind power and<END>}#21
-into wind power and<END>
+en energía eolica y<END>
 |
 @89
 ;003FD5B0{enables ultra high-speed<END>}#26
-enables ultra high-speed<END>
+permite ultra velocidad en<END>
 |
 @90
 ;003FD5C9{movement!<END>}#11
-movement!<END>
+el movimiento!<END>
 |
 @91
 ;003FD5D3{The howling of the dragon<END>}#27
-The howling of the dragon<END>
+¡El aullido del dragón<END>
 |
 @92
 ;003FD5ED{causes a tornado! The blue<END>}#28
-causes a tornado! The blue<END>
+provoca un tornado! El azul<END>
 |
 @93
 ;003FD608{flashing B-Daball tears<END>}#25
-flashing B-Daball tears<END>
+de la B-Desfera que brillan<END>
 |
 @94
 ;003FD620{your opponent into pieces!<END>}#28
-your opponent into pieces!<END>
+haciendo pedazos al rival!<END>
 |
 @95
 ;003FD63B{Only Wen can fire this<END>}#24
-Only Wen can fire this<END>
+¡Solo Wen puede disparar este<END>
 |
 @96
 ;003FD652{special shot!<END>}#15
-special shot!<END>
+tiro especial!<END>
 |
 @97
 ;003FD660{It's an irregular curve<END>}#25
-It's an irregular curve<END>
+¡Es una curva irregular<END>
 |
 @98
 ;003FD678{shot that is fired from <END>}#26
-shot that is fired from <END>
+que se dispara efectuado<END>
 |
 @99
 ;003FD691{the Revolver Core!<END>}#20
-the Revolver Core!<END>
+en el núcleo del revolver!<END>
 |
 @100
 ;003FD6A4{It attacks your opponent<END>}#26
-It attacks your opponent<END>
+¡Ataca a tu rival<END>
 |
 @101
 ;003FD6BD{by making zigzag<END>}#18
-by making zigzag<END>
+haciendo diagonales<END>
 |
 @102
 ;003FD6CE{movements!<END>}#12
-movements!<END>
+en los movimientos!<END>
 |
 @103
 ;003FD6D9{When the Sight Barrel is<END>}#26
-When the Sight Barrel is<END>
+Cuando el cañón de mira está<END>
 |
 @104
 ;003FD6F2{functioning at peak<END>}#21
-functioning at peak<END>
+funcionando a la máxima<END>
 |
 @105
 ;003FD706{capacity, you can fire the<END>}#28
-capacity, you can fire the<END>
+capacidad, puedes disparar<END>
 |
 @106
 ;003FD721{flashing thunder-shot,<END>}#24
-flashing thunder-shot,<END>
+un relámpago fulgurante,<END>
 |
 @107
 ;003FD738{which confuses your<END>}#21
-which confuses your<END>
+lo que confunde a<END>
 |
 @108
 ;003FD74C{opponent before colliding<END>}#27
-opponent before colliding<END>
+tu rival antes de chocar<END>
 |
 @109
 ;003FD766{violently into it!<END>}#20
-violently into it!<END>
+con toda su fuerza!<END>
 |
 @110
 ;003FD779{When the the dragon's roar<END>}#28
-When the the dragon's roar<END>
+¡Cuando el dragón ruge<END>
 |
 @111
 ;003FD794{is heard, the bright<END>}#22
-is heard, the bright<END>
+se oye, el brillante<END>
 |
 @112
 ;003FD7A9{flashing tornado tears<END>}#24
-flashing tornado tears<END>
+lágrimas que brillan como tornado<END>
 |
 @113
 ;003FD7C0{straight into your<END>}#20
-straight into your<END>
+directamente a tu<END>
 |
 @114
 ;003FD7D3{opponent! This is Li's<END>}#24
-opponent! This is Li's<END>
+oponente! Este es un<END>
 |
 @115
 ;003FD7EA{special shot!<END>}#15
-special shot!<END>
+disparo especial de Li!<END>
 |
 @116
 ;003FD7F8{When the terrifying<END>}#21
-When the terrifying<END>
+Cuando el aterrador<END>
 |
 @117
 ;003FD80C{dragon's roar echoes, a<END>}#25
-dragon's roar echoes, a<END>
+dragón, resuena un aullido<END>
 |
 @118
 ;003FD824{gigantic tornado assaults<END>}#27
-gigantic tornado assaults<END>
+del tornado gigantesco<END>
 |
 @119
 ;003FD83E{your opponent by<END>}#18
-your opponent by<END>
+que embiste a tu<END>
 |
 @120
 ;003FD84F{zigzagging!<END>}#13
-zigzagging!<END>
+oponente en diagonal!<END>
 |
 @121
 ;003FD85B{When the Sight Magazine is<END>}#28
-When the Sight Magazine is<END>
+¡Cuando la revista Sight<END>
 |
 @122
 ;003FD876{functioning at peak<END>}#21
-functioning at peak<END>
+funciona a su máxima<END>
 |
 @123
 ;003FD88A{capacity, the lightning<END>}#25
-capacity, the lightning<END>
+capacidad, el rayo<END>
 |
 @124
 ;003FD8A2{shot splits into three,<END>}#25
-shot splits into three,<END>
+se subdivide en tres,<END>
 |
 @125
 ;003FD8BA{confusing your opponent<END>}#25
-confusing your opponent<END>
+confundiendo a tu rival<END>
 |
 @126
 ;003FD8D2{before colliding violently<END>}#28
-before colliding violently<END>
+antes de chocar violentamente<END>
 |
 @127
 ;003FD8ED{with it!<END>}#10
-with it!<END>
+junto a ello!<END>
 |
 @128
 ;003FD8F6{The purple fire flares up<END>}#27
-The purple fire flares up<END>
+¡El fuego púrpura se aviva<END>
 |
 @129
 ;003FD910{and becomes a Lightning<END>}#25
-and becomes a Lightning<END>
+y se convierte en rayo<END>
 |
 @130
 ;003FD928{Ball, which then assaults<END>}#27
-Ball, which then assaults<END>
+esferico que golpea<END>
 |
 @131
 ;003FD942{your opponent directly!<END>}#25
-your opponent directly!<END>
+a tu rival directamente!<END>
 |
 @132
 ;003FD95A{This is Enjyu's special<END>}#25
-This is Enjyu's special<END>
+¡Es la habilidad especial<END>
 |
 @133
 ;003FD972{attack!<END>}#9
-attack!<END>
+de Enju que ataca!<END>
 |
 @134
 ;003FD97A{The inherent power of<END>}#23
-The inherent power of<END>
+¡El poder inherente de<END>
 |
 @135
 ;003FD990{thunder in the Power<END>}#22
-thunder in the Power<END>
+trueno es el poder<END>
 |
 @136
 ;003FD9A5{Shoulder is used to<END>}#21
-Shoulder is used to<END>
+usado en el hombro para<END>
 |
 @137
 ;003FD9B9{enhance the fired<END>}#19
-enhance the fired<END>
+realzar la potencia de<END>
 |
 @138
 ;003FD9CB{B-Daball's power and<END>}#22
-B-Daball's power and<END>
+fuego de la B-Daesfera<END>
 |
 @139
 ;003FD9E0{assails your opponent!<END>}#24
-assails your opponent!<END>
+atacando a tu oponente!<END>
 |
 @140
 ;003FD9F7{The purple thunder<END>}#20
-The purple thunder<END>
+¡El trueno púrpura<END>
 |
 @141
 ;003FDA0A{B-Daball zigzags,<END>}#19
-B-Daball zigzags,<END>
+B-Daesfera, zigzags,<END>
 |
 @142
 ;003FDA1C{producing shock waves,<END>}#24
-producing shock waves,<END>
+generando ondas de choque,<END>
 |
 @143
 ;003FDA33{and crushes your opponent!<END>}#28
-and crushes your opponent!<END>
+y aplasta a tu oponente!<END>
 |
 @144
 ;003FDA4E{The fiery thunder ball<END>}#24
-The fiery thunder ball<END>
+¡La bola de trueno y fuego<END>
 |
 @145
 ;003FDA65{from the Blazing Kahn <END>}#24
-from the Blazing Kahn <END>
+de Blazing Kahn<END>
 |
 @146
 ;003FDA7C{goes straight towards its<END>}#27
-goes straight towards its<END>
+se dirige hacia su<END>
 |
 @147
 ;003FDA96{target and crushes your<END>}#25
-target and crushes your<END>
+objetivo y aplasta al<END>
 |
 @148
 ;003FDAAE{opponent!<END>}#11
-opponent!<END>
+oponente!<END>
 |
 @149
 ;003FDAB8{The B-Daball fired from<END>}#25
-The B-Daball fired from<END>
+¡La B-Desfera disparada desde<END>
 |
 @150
 ;003FDAD0{the D. C. Core becomes a<END>}#26
-the D. C. Core becomes a<END>
+el D. C. Core se convierte<END>
 |
 @151
 ;003FDAE9{purple thunder-clad<END>}#21
-purple thunder-clad<END>
+revestido en un rayo púrpura<END>
 |
 @152
 ;003FDAFD{B-Daball and confuses your<END>}#28
-B-Daball and confuses your<END>
+B-Daesferas y confunde a tu<END>
 |
 @153
 ;003FDB18{opponent!<END>}#11
-opponent!<END>
+oponente!<END>
 |
 @154
 ;003FDB22{A deep, rosy light is<END>}#23
-A deep, rosy light is<END>
+¡Una luz, intensa y rosada es<END>
 |
 @155
 ;003FDB38{given off! A big flash of<END>}#27
-given off! A big flash of<END>
+emitido por un gran destello<END>
 |
 @156
 ;003FDB52{light moves in an s-curve<END>}#27
-light moves in an s-curve<END>
+de luz desplazandose en curva-s<END>
 |
 @157
 ;003FDB6C{over the field and<END>}#20
-over the field and<END>
+sobre el campo y<END>
 |
 @158
 ;003FDB7F{overwhelms your opponent!<END>}#27
-overwhelms your opponent!<END>
+abruma a tu rival!<END>
 |
 @159
 ;003FDB99{This is Liena's special<END>}#25
-This is Liena's special<END>
+¡Este es un ataque especial<END>
 |
 @160
 ;003FDBB1{attack!<END>}#9
-attack!<END>
+de Liena!<END>
 |
 @161
 ;003FDBB9{This special attack uses<END>}#26
-This special attack uses<END>
+¡Este ataque especial utiliza<END>
 |
 @162
 ;003FDBD2{the blistering power of<END>}#25
-the blistering power of<END>
+el poder arrollador del<END>
 |
 @163
 ;003FDBEA{the Garnet Wind's visor!<END>}#26
-the Garnet Wind's visor!<END>
+visor de viento de Garnet!<END>
 |
 @164
 ;003FDC03{The deep, rosy ball of<END>}#24
-The deep, rosy ball of<END>
+¡la bola y profunda y rosada de<END>
 |
 @165
 ;003FDC1A{light makes a big curve as<END>}#28
-light makes a big curve as<END>
+luz y hace que la curva<END>
 |
 @166
 ;003FDC35{it charges at your<END>}#20
-it charges at your<END>
+se carga en tu<END>
 |
 @167
 ;003FDC48{opponent. It engulfs your<END>}#27
-opponent. It engulfs your<END>
+oponente. Y envuelve<END>
 |
 @168
 ;003FDC62{opponent in sparks!<END>}#21
-opponent in sparks!<END>
+al rival en chispas!<END>
 |
 @169
 ;003FDC76{The purple B-Daballs--that<END>}#28
-The purple B-Daballs--that<END>
+¡Las B-daesferas púrpuras<END>
 |
 @170
 ;003FDC91{make you think of deadly<END>}#26
-make you think of deadly<END>
+te hacen pensar algo mortal<END>
 |
 @171
 ;003FDCAA{poison--zigzag on the<END>}#23
-poison--zigzag on the<END>
+veneno--diagonal sobre el<END>
 |
 @172
 ;003FDCC0{field! This is Haja's<END>}#23
-field! This is Haja's<END>
+campo! ¡Este es un disparo<END>
 |
 @173
 ;003FDCD6{special shot!<END>}#15
-special shot!<END>
+especial de Haja!<END>
 |
 @174
 ;003FDCE4{The B-Daball that is fired<END>}#28
-The B-Daball that is fired<END>
+¡La B-daesfera que se dispara<END>
 |
 @175
 ;003FDCFF{from the Wolfman's Tail<END>}#25
-from the Wolfman's Tail<END>
+de la cola del hombre lobo<END>
 |
 @176
 ;003FDD17{Grip zigzags all over the<END>}#27
-Grip zigzags all over the<END>
+el agarre se mueve en diagonal<END>
 |
 @177
 ;003FDD31{field!<END>}#8
-field!<END>
+por todo el campo!<END>
 |
 @178
 ;003FDD38{This is a special attack<END>}#26
-This is a special attack<END>
+¡Este es un ataque especial<END>
 |
 @179
 ;003FDD51{that enables you to launch<END>}#28
-that enables you to launch<END>
+que te permite iniciar<END>
 |
 @180
 ;003FDD6C{supreme rapid fire! It<END>}#24
-supreme rapid fire! It<END>
+un disparo rápido supremo!<END>
 |
 @181
 ;003FDD83{will overwhelm your<END>}#21
-will overwhelm your<END>
+¡Lo cuál abruma a tu<END>
 |
 @182
 ;003FDD97{opponent!<END>}#11
-opponent!<END>
+oponente!<END>
 |
 @183
 ;003FDDA1{<END>}#2
@@ -732,271 +732,271 @@ opponent!<END>
 |
 @184
 ;003FDDA2{This special attack allows<END>}#28
-This special attack allows<END>
+¡Este ataque especial permite<END>
 |
 @185
 ;003FDDBD{you to collect the<END>}#20
-you to collect the<END>
+que recojas las<END>
 |
 @186
 ;003FDDD0{B-Daballs in your zone<END>}#24
-B-Daballs in your zone<END>
+B-Daesferas de la zona<END>
 |
 @187
 ;003FDDE7{automatically!<END>}#16
-automatically!<END>
+automáticamente!<END>
 |
 @188
 ;003FDDF6{The blue flash of light<END>}#25
-The blue flash of light<END>
+¡El destello de luz azul<END>
 |
 @189
 ;003FDE0E{goes straight to your<END>}#23
-goes straight to your<END>
+va directamente hacia tu<END>
 |
 @190
 ;003FDE24{opponent and pulverizes<END>}#25
-opponent and pulverizes<END>
+rival y lo aplasta<END>
 |
 @191
 ;003FDE3C{their B-Daman!<END>}#16
-their B-Daman!<END>
+con su B-Daman!<END>
 |
 @192
 ;003FDE4B{When the rapid blue flash<END>}#27
-When the rapid blue flash<END>
+Cuando el rápido destello azul<END>
 |
 @193
 ;003FDE65{of light gets its opponent<END>}#28
-of light gets its opponent<END>
+de luz se acerca a su rival<END>
 |
 @194
 ;003FDE80{in its sights, it goes<END>}#24
-in its sights, it goes<END>
+una vez que apunta, se lanza<END>
 |
 @195
 ;003FDE97{straight towards their<END>}#24
-straight towards their<END>
+directamente hacia su<END>
 |
 @196
 ;003FDEAE{B-Daman until it nails it.<END>}#28
-B-Daman until it nails it.<END>
+B-Daman hasta conseguirlo.<END>
 |
 @197
 ;003FDEC9{The gigantic fire that is<END>}#27
-The gigantic fire that is<END>
+¡El gigantesco fuego que es<END>
 |
 @198
 ;003FDEE3{fired from the Saber<END>}#22
-fired from the Saber<END>
+disparado desde la espada<END>
 |
 @199
 ;003FDEF8{Barrel spreads<END>}#16
-Barrel spreads<END>
+que crea una barrea<END>
 |
 @200
 ;003FDF07{dramatically and bursts<END>}#25
-dramatically and bursts<END>
+de forma genial y estalla<END>
 |
 @201
 ;003FDF1F{into flames when it<END>}#21
-into flames when it<END>
+incendiando cuando<END>
 |
 @202
 ;003FDF33{reaches your opponent!<END>}#24
-reaches your opponent!<END>
+llega a tu oponente!<END>
 |
 @203
 ;003FDF4A{The phoenix's spirit<END>}#22
-The phoenix's spirit<END>
+¡El espíritu del fenix<END>
 |
 @204
 ;003FDF5F{engulfed in flames goes<END>}#25
-engulfed in flames goes<END>
+envuelto en llamas se va<END>
 |
 @205
 ;003FDF77{straight to your opponent<END>}#27
-straight to your opponent<END>
+directo hacia tu rival<END>
 |
 @206
 ;003FDF91{and burns him up! This is<END>}#27
-and burns him up! This is<END>
+y lo consume! ¡Esta es una<END>
 |
 @207
 ;003FDFAB{Joe's special attack!<END>}#23
-Joe's special attack!<END>
+ataque especial de Joe!<END>
 |
 @208
 ;003FDFC1{The power of the phoenix<END>}#26
-The power of the phoenix<END>
+¡El poder del fenix<END>
 |
 @209
 ;003FDFDA{contained in the Phoenix<END>}#26
-contained in the Phoenix<END>
+que figura en el<END>
 |
 @210
 ;003FDFF3{Visor explodes and<END>}#20
-Visor explodes and<END>
+Visor fenix explota y<END>
 |
 @211
 ;003FE006{produces roaring flames.<END>}#26
-produces roaring flames.<END>
+produce llamas abrasadoras.<END>
 |
 @212
 ;003FE01F{It burns your opponent up!<END>}#28
-It burns your opponent up!<END>
+y quema a tu oponente!<END>
 |
 @213
 ;003FE03A{The power of the phoenix<END>}#26
-The power of the phoenix<END>
+¡El poder del fenix<END>
 |
 @214
 ;003FE053{enclosed in the Phoenix<END>}#25
-enclosed in the Phoenix<END>
+que figura en el<END>
 |
 @215
 ;003FE06B{Wings becomes a blade of<END>}#26
-Wings becomes a blade of<END>
+Visor fenix explota y<END>
 |
 @216
 ;003FE084{fire and carves up the<END>}#24
-fire and carves up the<END>
+produce llamas abrasadoras<END>
 |
 @217
 ;003FE09B{ground in zigzags!<END>}#20
-ground in zigzags!<END>
+en terreno diagonal!<END>
 |
 @218
 ;003FE0AE{The Blue King Helm causes<END>}#27
-The Blue King Helm causes<END>
+¡El yelmo del rey azul provoca<END>
 |
 @219
 ;003FE0C8{tornadoes! The blue flames<END>}#28
-tornadoes! The blue flames<END>
+tornados! ¡La llama azul<END>
 |
 @220
 ;003FE0E3{replicate themselves and<END>}#26
-replicate themselves and<END>
+se expande y también<END>
 |
 @221
 ;003FE0FC{attack your opponent!<END>}#23
-attack your opponent!<END>
+ataca a tu oponente!<END>
 |
 @222
 ;003FE112{The Ohryu Helm creates<END>}#24
-The Ohryu Helm creates<END>
+¡El yelmo de Ohriu crea<END>
 |
 @223
 ;003FE129{tornadoes! The yellow<END>}#23
-tornadoes! The yellow<END>
+tornados! ¡El rayo<END>
 |
 @224
 ;003FE13F{lightning meanders its way<END>}#28
-lightning meanders its way<END>
+amarillo serpentea por el lugar<END>
 |
 @225
 ;003FE15A{to your opponent before<END>}#25
-to your opponent before<END>
+a tu rival antes de<END>
 |
 @226
 ;003FE172{finally charging into it!<END>}#27
-finally charging into it!<END>
+lanzarse por fin a ello!<END>
 |
 @227
 ;003FE18C{The Shinryu Helm causes<END>}#25
-The Shinryu Helm causes<END>
+¡El yelmo de Shinryu provoca<END>
 |
 @228
 ;003FE1A4{tornadoes, and its blue<END>}#25
-tornadoes, and its blue<END>
+tornados, y su azul<END>
 |
 @229
 ;003FE1BC{lightning draws a curve on<END>}#28
-lightning draws a curve on<END>
+rayo dibuja una curva sobre<END>
 |
 @230
 ;003FE1D7{the ground and assaults<END>}#25
-the ground and assaults<END>
+el suelo e impacta hacia<END>
 |
 @231
 ;003FE1EF{your opponent!<END>}#16
-your opponent!<END>
+tu oponente!<END>
 |
 @232
 ;003FE1FE{The tornado that is<END>}#21
-The tornado that is<END>
+¡El tornado que es<END>
 |
 @233
 ;003FE212{launched by the Kokuryu<END>}#25
-launched by the Kokuryu<END>
+puesto en marcha por Kokuryu<END>
 |
 @234
 ;003FE22A{Helm generates purple<END>}#23
-Helm generates purple<END>
+que usa el yelmo púrpura<END>
 |
 @235
 ;003FE240{flames! The flames go<END>}#23
-flames! The flames go<END>
+arde mucho! Las llamas van<END>
 |
 @236
 ;003FE256{straight at your opponent.<END>}#28
-straight at your opponent.<END>
+hacia tu oponente.<END>
 |
 @237
 ;003FE271{The power produced by the<END>}#27
-The power produced by the<END>
+La energía producida por<END>
 |
 @238
 ;003FE28B{Striker Core makes the<END>}#24
-Striker Core makes the<END>
+Striker Core fabrica la<END>
 |
 @239
 ;003FE2A2{shot B-Daball replicate<END>}#25
-shot B-Daball replicate<END>
+réplica de B-Daesfera disparada<END>
 |
 @240
 ;003FE2BA{itself and assails your<END>}#25
-itself and assails your<END>
+a si misma y ataca a el<END>
 |
 @241
 ;003FE2D2{opponent!<END>}#11
-opponent!<END>
+oponente!<END>
 |
 @242
 ;003FE2DC{The Asura Visor gives<END>}#23
-The Asura Visor gives<END>
+¡El visor Asura proporciona<END>
 |
 @243
 ;003FE2F2{thunder power to the<END>}#22
-thunder power to the<END>
+potencia de trueno para<END>
 |
 @244
 ;003FE307{B-Daball as it's fired. It<END>}#28
-B-Daball as it's fired. It<END>
+la B-Daesfera al dispararse. It<END>
 |
 @245
 ;003FE322{randomly zigzags toward<END>}#25
-randomly zigzags toward<END>
+avanzando en diagonal<END>
 |
 @246
 ;003FE33A{your opponent!<END>}#16
-your opponent!<END>
+hacia tu oponente!<END>
 |
 @247
 ;003FE349{The power produced by the<END>}#27
-The power produced by the<END>
+La energía producida por<END>
 |
 @248
 ;003FE363{Wolf Visor brings out the<END>}#27
-Wolf Visor brings out the<END>
+el visor lobo saca a relucir<END>
 |
 @249
 ;003FE37D{fury of the earth and<END>}#23
-fury of the earth and<END>
+la furia de la tierra y<END>
 |
 @250
 ;003FE393{blasts your opponent!<END>}#23
-blasts your opponent!<END>
+acaba con tu oponente!<END>
 |
 @251
 ;003FE3A9{<END>}#2
@@ -1004,43 +1004,43 @@ blasts your opponent!<END>
 |
 @252
 ;003FE3AA{This special attack allows<END>}#28
-This special attack allows<END>
+¡Este ataque especial permite<END>
 |
 @253
 ;003FE3C5{you to collect the<END>}#20
-you to collect the<END>
+que recojas las<END>
 |
 @254
 ;003FE3D8{B-Daballs in your zone<END>}#24
-B-Daballs in your zone<END>
+B-Daesferas de la zona<END>
 |
 @255
 ;003FE3EF{automatically!<END>}#16
-automatically!<END>
+automáticamente!<END>
 |
 @256
 ;003FE3FE{The Garuda Visor creates<END>}#26
-The Garuda Visor creates<END>
+¡El visor garuda crea<END>
 |
 @257
 ;003FE417{lots of wind! The blue<END>}#24
-lots of wind! The blue<END>
+mucho viento! ¡El tornado<END>
 |
 @258
 ;003FE42E{tornado zigzags all over<END>}#26
-tornado zigzags all over<END>
+azul avanza en diagonal por<END>
 |
 @259
 ;003FE447{the field and confuses<END>}#24
-the field and confuses<END>
+el campo y confunde<END>
 |
 @260
 ;003FE45E{your opponent!<END>}#16
-your opponent!<END>
+a tu oponente!<END>
 |
 @261
 ;003FE46D{The killer tornado caused<END>}#27
-The killer tornado caused<END>
+¡El tornado devastador provocó<END>
 |
 @262
 ;003FE487{by the Scorpion Visor<END>}#23
@@ -1060,59 +1060,59 @@ opponent!<END>
 |
 @266
 ;003FE4C2{This special attack allows<END>}#28
-This special attack allows<END>
+¡Este ataque especial permite<END>
 |
 @267
 ;003FE4DD{you to collect the<END>}#20
-you to collect the<END>
+que recojas las<END>
 |
 @268
 ;003FE4F0{B-Daballs in your zone<END>}#24
-B-Daballs in your zone<END>
+B-Daesferas de la zona<END>
 |
 @269
 ;003FE507{automatically!<END>}#16
-automatically!<END>
+automáticamente!<END>
 |
 @270
 ;003FE516{Fire spews forth from the<END>}#27
-Fire spews forth from the<END>
+¡El fuego brota de<END>
 |
 @271
 ;003FE530{fury of the earth! A<END>}#22
-fury of the earth! A<END>
+la furia de la tierra! ¡Y<END>
 |
 @272
 ;003FE545{high-speed fireball<END>}#21
-high-speed fireball<END>
+lanza bolas de fuego<END>
 |
 @273
 ;003FE559{attacks your opponent<END>}#23
-attacks your opponent<END>
+atacando a tu oponente<END>
 |
 @274
 ;003FE56F{directly! This is Gunnos's<END>}#28
-directly! This is Gunnos's<END>
+directamente! ¡Este es un disparo<END>
 |
 @275
 ;003FE58A{special shot!<END>}#15
-special shot!<END>
+especial de Gunnos!<END>
 |
 @276
 ;003FE598{Out of the power of<END>}#21
-Out of the power of<END>
+¡Gracias al poder de<END>
 |
 @277
 ;003FE5AC{darkness, tiny cross-like<END>}#27
-darkness, tiny cross-like<END>
+oscuridad, una forma de luz<END>
 |
 @278
 ;003FE5C6{lights burst forth from<END>}#25
-lights burst forth from<END>
+explotaron sobre<END>
 |
 @279
 ;003FE5DE{the Disguise Barrel!<END>}#22
-the Disguise Barrel!<END>
+el barril del disfraz!<END>
 |
 @280
 ;003FE5F3{<END>}#2
@@ -1120,67 +1120,67 @@ the Disguise Barrel!<END>
 |
 @281
 ;003FE5F4{This special attack allows<END>}#28
-This special attack allows<END>
+¡Este ataque especial permite<END>
 |
 @282
 ;003FE60F{you to collect the<END>}#20
-you to collect the<END>
+que recojas las<END>
 |
 @283
 ;003FE622{B-Daballs in your zone<END>}#24
-B-Daballs in your zone<END>
+B-Daesferas de la zona<END>
 |
 @284
 ;003FE639{automatically!<END>}#16
-automatically!<END>
+automáticamente!<END>
 |
 @285
 ;003FE648{The power of darkness<END>}#23
-The power of darkness<END>
+¡El poder de la oscuridad<END>
 |
 @286
 ;003FE65E{contained in the Disguise<END>}#27
-contained in the Disguise<END>
+contenido en el Visor<END>
 |
 @287
 ;003FE678{Visor is explosive! The<END>}#25
-Visor is explosive! The<END>
+del traje es explosivo! The<END>
 |
 @288
 ;003FE690{intense power of darkness<END>}#27
-intense power of darkness<END>
+¡El intenso poder de la oscuridad<END>
 |
 @289
 ;003FE6AA{blasts away rapidly! The<END>}#26
-blasts away rapidly! The<END>
+dispara a toda velocidad! The<END>
 |
 @290
 ;003FE6C3{opponent shot by this SPA<END>}#27
-opponent shot by this SPA<END>
+¡Dispara al adversario con el SPA<END>
 |
 @291
 ;003FE6DD{will start to move in slow<END>}#28
-will start to move in slow<END>
+que se mueve en cámara<END>
 |
 @292
 ;003FE6F8{motion!<END>}#9
-motion!<END>
+lenta!<END>
 |
 @293
 ;003FE700{The fury of the thunder<END>}#25
-The fury of the thunder<END>
+¡La furia del trueno<END>
 |
 @294
 ;003FE718{turns itself into little<END>}#26
-turns itself into little<END>
+se convierte en un pequeño<END>
 |
 @295
 ;003FE731{lights that slither around<END>}#28
-lights that slither around<END>
+haz de luz que se desliza<END>
 |
 @296
 ;003FE74C{the field!<END>}#12
-the field!<END>
+por todo el campo!<END>
 |
 @297
 ;003FE757{<END>}#2
@@ -1188,35 +1188,35 @@ the field!<END>
 |
 @298
 ;003FE758{This special attack allows<END>}#28
-This special attack allows<END>
+¡Este ataque especial permite<END>
 |
 @299
 ;003FE773{you to collect the<END>}#20
-you to collect the<END>
+que recojas las<END>
 |
 @300
 ;003FE786{B-Daballs in your zone<END>}#24
-B-Daballs in your zone<END>
+B-Daesferas de la zona<END>
 |
 @301
 ;003FE79D{automatically!<END>}#16
-automatically!<END>
+automáticamente!<END>
 |
 @302
 ;003FE7AC{The sacred power turns<END>}#24
-The sacred power turns<END>
+¡El poder sagrado se convierte<END>
 |
 @303
 ;003FE7C3{itself into crosses made<END>}#26
-itself into crosses made<END>
+en cruces formadas<END>
 |
 @304
 ;003FE7DC{of light and strikes your<END>}#27
-of light and strikes your<END>
+en luz y lanza destellos<END>
 |
 @305
 ;003FE7F6{opponent!<END>}#11
-opponent!<END>
+al oponente!<END>
 |
 @306
 ;003FE800{<END>}#2
@@ -1224,55 +1224,55 @@ opponent!<END>
 |
 @307
 ;003FE801{This special attack allows<END>}#28
-This special attack allows<END>
+¡Este ataque especial permite<END>
 |
 @308
 ;003FE81C{you to collect the<END>}#20
-you to collect the<END>
+que recojas las<END>
 |
 @309
 ;003FE82F{B-Daballs in your zone<END>}#24
-B-Daballs in your zone<END>
+B-Daesferas de la zona<END>
 |
 @310
 ;003FE846{automatically!<END>}#16
-automatically!<END>
+automáticamente!<END>
 |
 @311
 ;003FE855{The evil light forms a<END>}#24
-The evil light forms a<END>
+¡La luz maligna forma<END>
 |
 @312
 ;003FE86C{cross and strikes your<END>}#24
-cross and strikes your<END>
+cruz que aporrea<END>
 |
 @313
 ;003FE883{opponent! It zigzags<END>}#22
-opponent! It zigzags<END>
+a tu adversario! ¡Y se<END>
 |
 @314
 ;003FE898{across the field and<END>}#22
-across the field and<END>
+desplaza a través del campo<END>
 |
 @315
 ;003FE8AD{bewilders your opponent!<END>}#26
-bewilders your opponent!<END>
+desorientando a tu rival!<END>
 |
 @316
 ;003FE8C6{The evil light gathers<END>}#24
-The evil light gathers<END>
+¡La luz maligna se acumula<END>
 |
 @317
 ;003FE8DD{itself up to blast a<END>}#22
-itself up to blast a<END>
+preparandose para lanzarse<END>
 |
 @318
 ;003FE8F2{curving B-Daball that will<END>}#28
-curving B-Daball that will<END>
+en una B-daesfera en curva<END>
 |
 @319
 ;003FE90D{slam into your opponent!<END>}#26
-slam into your opponent!<END>
+que embiste a tu rival!<END>
 |
 @320
 ;003FE926{<END>}#2
@@ -1280,95 +1280,95 @@ slam into your opponent!<END>
 |
 @321
 ;003FE927{It has the power to<END>}#21
-It has the power to<END>
+¡Tiene el poder de<END>
 |
 @322
 ;003FE93B{totally bewilder your<END>}#23
-totally bewilder your<END>
+dejar desconcertado a<END>
 |
 @323
 ;003FE951{opponent!<END>}#11
-opponent!<END>
+tu oponente!<END>
 |
 @324
 ;003FE95B{It fires a ball of blue<END>}#25
-It fires a ball of blue<END>
+¡Lanza una bola de fuego azul<END>
 |
 @325
 ;003FE973{haze that makes it hard to<END>}#28
-haze that makes it hard to<END>
+de neblina que dificulta<END>
 |
 @326
 ;003FE98E{figure out what it really<END>}#27
-figure out what it really<END>
+la visión del enemigo!<END>
 |
 @327
 ;003FE9A8{is! Its zigzag movement<END>}#25
-is! Its zigzag movement<END>
+¡Es un ataque en diagonal<END>
 |
 @328
 ;003FE9C0{confuses your opponent!<END>}#25
-confuses your opponent!<END>
+que confunde a tu rival!<END>
 |
 @329
 ;003FE9D8{This is Aqulas's special<END>}#26
-This is Aqulas's special<END>
+¡Este es un disparo<END>
 |
 @330
 ;003FE9F1{shot!<END>}#7
-shot!<END>
+especial de Aqulas!<END>
 |
 @331
 ;003FE9F7{This SPA produces<END>}#19
-This SPA produces<END>
+¡Este Spa produce<END>
 |
 @332
 ;003FEA09{distinctive smoke that<END>}#24
-distinctive smoke that<END>
+un humo genuino de<END>
 |
 @333
 ;003FEA20{will scare your opponent<END>}#26
-will scare your opponent<END>
+que asusta a tu adversario<END>
 |
 @334
 ;003FEA39{into submission! Anyone<END>}#25
-into submission! Anyone<END>
+hasta paralizarlo! ¡Cualquiera<END>
 |
 @335
 ;003FEA51{who has been covered in<END>}#25
-who has been covered in<END>
+que ha sido objeto de<END>
 |
 @336
 ;003FEA69{the smoke will move much<END>}#26
-the smoke will move much<END>
+de arrojar un gran humo<END>
 |
 @337
 ;003FEA82{slower than usual!<END>}#20
-slower than usual!<END>
+mas lento de lo habitual!<END>
 |
 @338
 ;003FEA95{The poisonous smoke will<END>}#26
-The poisonous smoke will<END>
+¡El humo tóxico hará que<END>
 |
 @339
 ;003FEAAE{split in two and charge at<END>}#28
-split in two and charge at<END>
+dividirse en dos y cargar contra<END>
 |
 @340
 ;003FEAC9{your opponent! It doesn't<END>}#27
-your opponent! It doesn't<END>
+tu oponente! No es<END>
 |
 @341
 ;003FEAE3{have much destructive<END>}#23
-have much destructive<END>
+un poder muy destructivo,<END>
 |
 @342
 ;003FEAF9{power, but it will really<END>}#27
-power, but it will really<END>
+pero, si logrará<END>
 |
 @343
 ;003FEB13{confuse your opponent!<END>}#24
-confuse your opponent!<END>
+confundir a tu adversario!<END>
 |
 @344
 ;003FEB2A{<END>}#2
@@ -1376,39 +1376,39 @@ confuse your opponent!<END>
 |
 @345
 ;003FEB2B{This special attack allows<END>}#28
-This special attack allows<END>
+¡Este ataque especial permite<END>
 |
 @346
 ;003FEB46{you to collect the<END>}#20
-you to collect the<END>
+que recojas las<END>
 |
 @347
 ;003FEB59{B-Daballs in your zone<END>}#24
-B-Daballs in your zone<END>
+B-Daesferas de la zona<END>
 |
 @348
 ;003FEB70{automatically!<END>}#16
-automatically!<END>
+automáticamente!<END>
 |
 @349
 ;003FEB7F{The speedy movement, like<END>}#27
-The speedy movement, like<END>
+¡El movimiento será veloz<END>
 |
 @350
 ;003FEB99{a tiger hunting its prey,<END>}#27
-a tiger hunting its prey,<END>
+como el de un trigre que acecha,<END>
 |
 @351
 ;003FEBB3{chases and hits your<END>}#22
-chases and hits your<END>
+persigue y golpea<END>
 |
 @352
 ;003FEBC8{opponent! This is Kiba's<END>}#26
-opponent! This is Kiba's<END>
+a su rival! ¡Este es un<END>
 |
 @353
 ;003FEBE1{special attack!<END>}#17
-special attack!<END>
+ataque especial de Kiba!<END>
 |
 @354
 ;003FEBF1{<END>}#2
@@ -1416,47 +1416,47 @@ special attack!<END>
 |
 @355
 ;003FEBF2{This special attack allows<END>}#28
-This special attack allows<END>
+¡Este ataque especial permite<END>
 |
 @356
 ;003FEC0D{you to collect the<END>}#20
-you to collect the<END>
+que recojas las<END>
 |
 @357
 ;003FEC20{B-Daballs in your zone<END>}#24
-B-Daballs in your zone<END>
+B-Daesferas de la zona<END>
 |
 @358
 ;003FEC37{automatically!<END>}#16
-automatically!<END>
+automáticamente!<END>
 |
 @359
 ;003FEC46{The phantasmagoric magic<END>}#26
-The phantasmagoric magic<END>
+¡La magia fantasmágorica<END>
 |
 @360
 ;003FEC5F{ball that is fired from<END>}#25
-ball that is fired from<END>
+en esfera que se dispara por<END>
 |
 @361
 ;003FEC77{the Revolver Core zigzags<END>}#27
-the Revolver Core zigzags<END>
+el revolver core en diagonal<END>
 |
 @362
 ;003FEC91{and strikes your opponent!<END>}#28
-and strikes your opponent!<END>
+y golpea a tu adversario!<END>
 |
 @363
 ;003FECAC{It has a special effect<END>}#25
-It has a special effect<END>
+¡Tiene un efecto especial<END>
 |
 @364
 ;003FECC4{that can really confuse<END>}#25
-that can really confuse<END>
+que pueden confundir<END>
 |
 @365
 ;003FECDC{your opponent!<END>}#16
-your opponent!<END>
+a tu adversario!<END>
 |
 @366
 ;003FECEB{<END>}#2
@@ -1464,131 +1464,131 @@ your opponent!<END>
 |
 @367
 ;003FECEC{This special attack allows<END>}#28
-This special attack allows<END>
+¡Este ataque especial permite<END>
 |
 @368
 ;003FED07{you to collect the<END>}#20
-you to collect the<END>
+que recojas las<END>
 |
 @369
 ;003FED1A{B-Daballs in your zone<END>}#24
-B-Daballs in your zone<END>
+B-Daesferas de la zona<END>
 |
 @370
 ;003FED31{automatically!<END>}#16
-automatically!<END>
+automáticamente!<END>
 |
 @371
 ;003FED40{A huge tornado produces a<END>}#27
-A huge tornado produces a<END>
+¡Un enorme tornado que genera<END>
 |
 @372
 ;003FED5A{blue flash of light! It<END>}#25
-blue flash of light! It<END>
+un destello de luz azul! Se<END>
 |
 @373
 ;003FED72{travels at high-speed and<END>}#27
-travels at high-speed and<END>
+desplaza a gran velocidad<END>
 |
 @374
 ;003FED8C{hits your opponent<END>}#20
-hits your opponent<END>
+impactando a tu rival<END>
 |
 @375
 ;003FED9F{directly! This is Jinbee's<END>}#28
-directly! This is Jinbee's<END>
+en el blanco! ¡Este es un<END>
 |
 @376
 ;003FEDBA{special shot!<END>}#15
-special shot!<END>
+disparo especial de Jinbee!<END>
 |
 @377
 ;003FEDC8{The B-Daball replicates<END>}#25
-The B-Daball replicates<END>
+¡La B-daesfera se replica<END>
 |
 @378
 ;003FEDE0{itself by using the power<END>}#27
-itself by using the power<END>
+a si misma utilizando energía<END>
 |
 @379
 ;003FEDFA{of darkness, which really<END>}#27
-of darkness, which really<END>
+de la oscuridad, que realmente<END>
 |
 @380
 ;003FEE14{bewilders your opponent!<END>}#26
-bewilders your opponent!<END>
+desorienta a tu rival!<END>
 |
 @381
 ;003FEE2D{This is Biarce's special<END>}#26
-This is Biarce's special<END>
+¡Este es un disparo<END>
 |
 @382
 ;003FEE46{shot!<END>}#7
-shot!<END>
+especial de Biarce!<END>
 |
 @383
 ;003FEE4C{The gigantic tornado that<END>}#27
-The gigantic tornado that<END>
+¡El gigantesco tornado<END>
 |
 @384
 ;003FEE66{is fired from the Super<END>}#25
-is fired from the Super<END>
+es expulsado desde<END>
 |
 @385
 ;003FEE7E{King Helm zigzags around<END>}#26
-King Helm zigzags around<END>
+el Yelmo del rey en diagonal<END>
 |
 @386
 ;003FEE97{the field and confuses<END>}#24
-the field and confuses<END>
+el campo y confude<END>
 |
 @387
 ;003FEEAE{your opponent! It<END>}#19
-your opponent! It<END>
+a tu oponente! ¡Es<END>
 |
 @388
 ;003FEEC0{demolishes everything on<END>}#26
-demolishes everything on<END>
+destructivo a su paso<END>
 |
 @389
 ;003FEED9{the field!<END>}#12
-the field!<END>
+por todo el campo!<END>
 |
 @390
 ;003FEEE4{The aura coming from the<END>}#26
-The aura coming from the<END>
+¡El aura que emana del<END>
 |
 @391
 ;003FEEFD{Side Shield becomes a<END>}#23
-Side Shield becomes a<END>
+escudo oculto se convierte<END>
 |
 @392
 ;003FEF13{brilliant light and<END>}#21
-brilliant light and<END>
+en luz deslumbrante que<END>
 |
 @393
 ;003FEF27{temporarily increases your<END>}#28
-temporarily increases your<END>
+sube temporalmente la<END>
 |
 @394
 ;003FEF42{B-Daman's defenses!<END>}#21
-B-Daman's defenses!<END>
+defensa del B-Daman!<END>
 |
 @395
 ;003FEF56{The wind-stream made by<END>}#25
-The wind-stream made by<END>
+¡La corriente de aire es<END>
 |
 @396
 ;003FEF6E{the Garnet Wings creates a<END>}#28
-the Garnet Wings creates a<END>
+generada por el viento de garnet<END>
 |
 @397
 ;003FEF89{whirlwind and produces<END>}#24
-whirlwind and produces<END>
+el torbellino que produce<END>
 |
 @398
 ;003FEFA0{flames!<END>}#9
-flames!<END>
+llamaradas!<END>
 |
 @399
 ;003FEFA8{<END>}#2
@@ -1596,111 +1596,111 @@ flames!<END>
 |
 @400
 ;003FEFA9{This special attack allows<END>}#28
-This special attack allows<END>
+¡Este ataque especial permite<END>
 |
 @401
 ;003FEFC4{you to collect the<END>}#20
-you to collect the<END>
+que recojas las<END>
 |
 @402
 ;003FEFD7{B-Daballs in your zone<END>}#24
-B-Daballs in your zone<END>
+B-Daesferas de la zona<END>
 |
 @403
 ;003FEFEE{automatically!<END>}#16
-automatically!<END>
+automáticamente!<END>
 |
 @404
 ;003FEFFD{The aura coming from the<END>}#26
-The aura coming from the<END>
+¡El aura que emana del<END>
 |
 @405
 ;003FF016{Shield becomes a glaring<END>}#26
-Shield becomes a glaring<END>
+escudo llama la atención<END>
 |
 @406
 ;003FF02F{light and temporarily<END>}#23
-light and temporarily<END>
+cubriendose de luz y<END>
 |
 @407
 ;003FF045{increases your B-Daman's<END>}#26
-increases your B-Daman's<END>
+potencia la defensa<END>
 |
 @408
 ;003FF05E{defenses!<END>}#11
-defenses!<END>
+de tu B-Daman!<END>
 |
 @409
 ;003FF068{The intensely hot sparks<END>}#26
-The intensely hot sparks<END>
+¡Las chispas de un calor<END>
 |
 @410
 ;003FF081{from the Crimson Visor<END>}#24
-from the Crimson Visor<END>
+intenso del Visor carmesí<END>
 |
 @411
 ;003FF098{cause thunder and attack<END>}#26
-cause thunder and attack<END>
+y causa truenos y ataca<END>
 |
 @412
 ;003FF0B1{your opponent directly!<END>}#25
-your opponent directly!<END>
+a tu rival directamente!<END>
 |
 @413
 ;003FF0C9{The wind created by the<END>}#25
-The wind created by the<END>
+¡El viento generado por<END>
 |
 @414
 ;003FF0E1{Shinobi Visor becomes a<END>}#25
-Shinobi Visor becomes a<END>
+el visor Shinobi se convierte<END>
 |
 @415
 ;003FF0F9{tornado and blows<END>}#19
-tornado and blows<END>
+en tornado y ráfagas de viento<END>
 |
 @416
 ;003FF10B{curvingly over the field!<END>}#27
-curvingly over the field!<END>
+serpenteando por el campo!<END>
 |
 @417
 ;003FF125{The tornado produced by<END>}#25
-The tornado produced by<END>
+¡El tornado generado por<END>
 |
 @418
 ;003FF13D{the Shark Head blows in a<END>}#27
-the Shark Head blows in a<END>
+la cabeza de tiburon sopla<END>
 |
 @419
 ;003FF157{curving fashion and chases<END>}#28
-curving fashion and chases<END>
+en líneas curvas y<END>
 |
 @420
 ;003FF172{down your opponent!<END>}#21
-down your opponent!<END>
+arremete contra tu rival!<END>
 |
 @421
 ;003FF186{Supersonic rapid-fire is<END>}#26
-Supersonic rapid-fire is<END>
+¡El disparo rápido sónico<END>
 |
 @422
 ;003FF19F{produced by this magazine!<END>}#28
-produced by this magazine!<END>
+elaborado por la revista!<END>
 |
 @423
 ;003FF1BA{The rapid-fire<END>}#16
-The rapid-fire<END>
+¡El disparo rápido<END>
 |
 @424
 ;003FF1C9{relentlessly attacks your<END>}#27
-relentlessly attacks your<END>
+ataca sin tregua a tu<END>
 |
 @425
 ;003FF1E3{opponent, like a surge of<END>}#27
-opponent, like a surge of<END>
+oponente, en una oleada<END>
 |
 @426
 ;003FF1FD{waves hitting the shore!<END>}#26
-waves hitting the shore!<END>
+de olas que rompen la orilla!<END>
 |
 @427
 ;003FF216{<END>}#2
@@ -1708,155 +1708,155 @@ waves hitting the shore!<END>
 |
 @428
 ;003FF217{This special attack allows<END>}#28
-This special attack allows<END>
+¡Este ataque especial permite<END>
 |
 @429
 ;003FF232{you to collect the<END>}#20
-you to collect the<END>
+que recojas las<END>
 |
 @430
 ;003FF245{B-Daballs in your zone<END>}#24
-B-Daballs in your zone<END>
+B-Daesferas de la zona<END>
 |
 @431
 ;003FF25C{automatically!<END>}#16
-automatically!<END>
+automáticamente!<END>
 |
 @432
 ;003FF26B{The B-Daball engulfed with<END>}#28
-The B-Daball engulfed with<END>
+¡La B-daesfera se cubre<END>
 |
 @433
 ;003FF286{lightning is fired from<END>}#25
-lightning is fired from<END>
+de un rayo que es disparado<END>
 |
 @434
 ;003FF29E{the Short Stroke Drive<END>}#24
-the Short Stroke Drive<END>
+por un proyectil corto<END>
 |
 @435
 ;003FF2B5{Core! It strikes your<END>}#23
-Core! It strikes your<END>
+que sorprenderá,<END>
 |
 @436
 ;003FF2CB{opponent directly with<END>}#24
-opponent directly with<END>
+al oponente con una<END>
 |
 @437
 ;003FF2E2{incredible speed!<END>}#19
-incredible speed!<END>
+increible velocidad!<END>
 |
 @438
 ;003FF2F4{The power of darkness<END>}#23
-The power of darkness<END>
+El poder de la oscuridad<END>
 |
 @439
 ;003FF30A{surging from the Hades<END>}#24
-surging from the Hades<END>
+que surge del Visor<END>
 |
 @440
 ;003FF321{Visor produces purple<END>}#23
-Visor produces purple<END>
+hades y que produce<END>
 |
 @441
 ;003FF337{shock-waves!<END>}#14
-shock-waves!<END>
+ondas de choque moradas!<END>
 |
 @442
 ;003FF344{The powerful light<END>}#20
-The powerful light<END>
+¡La luz intensa<END>
 |
 @443
 ;003FF357{flashing from the Case<END>}#24
-flashing from the Case<END>
+parpadeando en su carcasa<END>
 |
 @444
 ;003FF36E{Trigger flies over the<END>}#24
-Trigger flies over the<END>
+de tigre sobrevolando<END>
 |
 @445
 ;003FF385{field! The high-speed<END>}#23
-field! The high-speed<END>
+el campo! ¡La alta velocidad<END>
 |
 @446
 ;003FF39B{flames will demolish your<END>}#27
-flames will demolish your<END>
+de llamas arrasarán al<END>
 |
 @447
 ;003FF3B5{opponent!<END>}#11
-opponent!<END>
+oponente!<END>
 |
 @448
 ;003FF3BF{When the rapid-firing<END>}#23
-When the rapid-firing<END>
+¡Cuando el disparo rápido<END>
 |
 @449
 ;003FF3D5{system of the Short <END>}#22
-system of the Short <END>
+del sistema corto <END>
 |
 @450
 ;003FF3EA{Strike Core is working at<END>}#27
-Strike Core is working at<END>
+del Strike Core trabajando a<END>
 |
 @451
 ;003FF404{max capacity, it sends out<END>}#28
-max capacity, it sends out<END>
+capacidad máxima, envía<END>
 |
 @452
 ;003FF41F{a shower of glowing<END>}#21
-a shower of glowing<END>
+una lluvia de luces brillantes<END>
 |
 @453
 ;003FF433{B-Daballs that crushes<END>}#24
-B-Daballs that crushes<END>
+de B-Daesferas que impactan<END>
 |
 @454
 ;003FF44A{everything into<END>}#17
-everything into<END>
+en todo dejando<END>
 |
 @455
 ;003FF45A{smithereens!<END>}#14
-smithereens!<END>
+mil pedazos!<END>
 |
 @456
 ;003FF467{The shock waves emanating<END>}#27
-The shock waves emanating<END>
+¡Las ondas de choque que emanan<END>
 |
 @457
 ;003FF481{from the earth make a<END>}#23
-from the earth make a<END>
+de la tierra, haciendo<END>
 |
 @458
 ;003FF497{zigzag motion, totally<END>}#24
-zigzag motion, totally<END>
+movimientos en diagonal,<END>
 |
 @459
 ;003FF4AE{confusing your opponent!<END>}#26
-confusing your opponent!<END>
+que confunden al oponente!<END>
 |
 @460
 ;003FF4C7{The intense light<END>}#19
-The intense light<END>
+¡La luz intensa<END>
 |
 @461
 ;003FF4D9{emanating from the<END>}#20
-emanating from the<END>
+que emana de la<END>
 |
 @462
 ;003FF4EC{Blizzard Barrel causes the<END>}#28
-Blizzard Barrel causes the<END>
+barrera gélida provocada por<END>
 |
 @463
 ;003FF507{B-Daball to replicate<END>}#23
-B-Daball to replicate<END>
+la B-Daesfera que se duplica<END>
 |
 @464
 ;003FF51D{itself and go after your<END>}#26
-itself and go after your<END>
+a si misma y va por tu<END>
 |
 @465
 ;003FF536{opponent!<END>}#11
-opponent!<END>
+oponente!<END>
 |
 @466
 ;003FF540{<END>}#2
@@ -1864,75 +1864,75 @@ opponent!<END>
 |
 @467
 ;003FF541{This special attack allows<END>}#28
-This special attack allows<END>
+¡Este ataque especial permite<END>
 |
 @468
 ;003FF55C{you to collect the<END>}#20
-you to collect the<END>
+que recojas las<END>
 |
 @469
 ;003FF56F{B-Daballs in your zone<END>}#24
-B-Daballs in your zone<END>
+B-Daesferas de la zona<END>
 |
 @470
 ;003FF586{automatically!<END>}#16
-automatically!<END>
+automáticamente!<END>
 |
 @471
 ;003FF595{The tornado of darkness<END>}#25
-The tornado of darkness<END>
+¡El tornado de oscuridad<END>
 |
 @472
 ;003FF5AD{produced by the Quick<END>}#23
-produced by the Quick<END>
+se produce por una carga<END>
 |
 @473
 ;003FF5C3{Loading Core creates an<END>}#25
-Loading Core creates an<END>
+de Core creada por una<END>
 |
 @474
 ;003FF5DB{illusion! Its dizzying<END>}#24
-illusion! Its dizzying<END>
+ilusión! ¡Es vertiginoso<END>
 |
 @475
 ;003FF5F2{movement as it rolls<END>}#22
-movement as it rolls<END>
+movimiento al rodar<END>
 |
 @476
 ;003FF607{around hiding itself<END>}#22
-around hiding itself<END>
+intentando ocultarse que<END>
 |
 @477
 ;003FF61C{confuses your opponent!<END>}#25
-confuses your opponent!<END>
+confunde a tu rival!<END>
 |
 @478
 ;003FF634{The power of darkness<END>}#23
-The power of darkness<END>
+El poder de la oscuridad<END>
 |
 @479
 ;003FF64A{enables both the raging<END>}#25
-enables both the raging<END>
+permite tanto a la furia<END>
 |
 @480
 ;003FF662{rapid-fire and<END>}#16
-rapid-fire and<END>
+del disparo rápido y<END>
 |
 @481
 ;003FF671{quick-loading function!<END>}#25
-quick-loading function!<END>
+la función de carga rápida!<END>
 |
 @482
 ;003FF689{Overwhelm your opponent<END>}#25
-Overwhelm your opponent<END>
+¡Arremete contra tu rival<END>
 |
 @483
 ;003FF6A1{with this supreme<END>}#19
-with this supreme<END>
+con un supremo<END>
 |
 @484
 ;003FF6B3{rapid-fire!<END>}#13
-rapid-fire!<END>
+disparo rápido!<END>
 |
 @485
 ;003FF6BF{<END>}#2
@@ -1940,67 +1940,67 @@ rapid-fire!<END>
 |
 @486
 ;003FF6C0{This special attack allows<END>}#28
-This special attack allows<END>
+¡Este ataque especial permite<END>
 |
 @487
 ;003FF6DB{you to collect the<END>}#20
-you to collect the<END>
+que recojas las<END>
 |
 @488
 ;003FF6EE{B-Daballs in your zone<END>}#24
-B-Daballs in your zone<END>
+B-Daesferas de la zona<END>
 |
 @489
 ;003FF705{automatically!<END>}#16
-automatically!<END>
+automáticamente!<END>
 |
 @490
 ;003FF714{This special ball has a<END>}#25
-This special ball has a<END>
+¡Esta esfera especial<END>
 |
 @491
 ;003FF72C{rubber center which<END>}#21
-rubber center which<END>
+hecha de goma<END>
 |
 @492
 ;003FF740{creates the drive effect!<END>}#27
-creates the drive effect!<END>
+crea el efecto de impulso!<END>
 |
 @493
 ;003FF75A{It's wrapped in flames and<END>}#28
-It's wrapped in flames and<END>
+¡Se envuelve en llamas<END>
 |
 @494
 ;003FF775{flies straight at your<END>}#24
-flies straight at your<END>
+y se dirige hacia tu<END>
 |
 @495
 ;003FF78C{opponent!<END>}#11
-opponent!<END>
+oponente!<END>
 |
 @496
 ;003FF796{When the Drive Shot is<END>}#24
-When the Drive Shot is<END>
+¡Cuando el disparo dirigido<END>
 |
 @497
 ;003FF7AD{fired from the core that<END>}#26
-fired from the core that<END>
+emerge desde el núcleo<END>
 |
 @498
 ;003FF7C6{it's matched with, it'll<END>}#26
-it's matched with, it'll<END>
+con lo que se combine,<END>
 |
 @499
 ;003FF7DF{show a destructive power<END>}#26
-show a destructive power<END>
+se hará un disparo destructivo<END>
 |
 @500
 ;003FF7F8{far greater than a normal<END>}#27
-far greater than a normal<END>
+que llegará más lejos<END>
 |
 @501
 ;003FF812{Drive Shot!<END>}#13
-Drive Shot!<END>
+de un disparo común!<END>
 |
 @502
 ;003FF81E{<END>}#2
@@ -2008,55 +2008,55 @@ Drive Shot!<END>
 |
 @503
 ;003FF81F{The huge flames head<END>}#22
-The huge flames head<END>
+¡Las enormes llamas se<END>
 |
 @504
 ;003FF834{directly for your opponent!<END>}#29
-directly for your opponent!<END>
+dirigen hacia tu oponente!<END>
 |
 @505
 ;003FF850{This special ball is made<END>}#27
-This special ball is made<END>
+¡Esta esfera especial está hecha<END>
 |
 @506
 ;003FF86A{of two, differently<END>}#21
-of two, differently<END>
+de dos, diferentes<END>
 |
 @507
 ;003FF87E{weighted materials!<END>}#21
-weighted materials!<END>
+materiales pesados!<END>
 |
 @508
 ;003FF892{It zigzags all over the<END>}#25
-It zigzags all over the<END>
+¡Se desplaza en diagonal<END>
 |
 @509
 ;003FF8AA{field!<END>}#8
-field!<END>
+por todo el campo!<END>
 |
 @510
 ;003FF8B1{When the Random Shot is<END>}#25
-When the Random Shot is<END>
+¡Cuando un disparo al azar<END>
 |
 @511
 ;003FF8C9{fired from the core that<END>}#26
-fired from the core that<END>
+se lanza desde el núcleo<END>
 |
 @512
 ;003FF8E2{it's matched with, it'll<END>}#26
-it's matched with, it'll<END>
+con lo que se combine, se hará<END>
 |
 @513
 ;003FF8FB{show a destructive power<END>}#26
-show a destructive power<END>
+mostrar un poder destructivo<END>
 |
 @514
 ;003FF914{far greater than a normal<END>}#27
-far greater than a normal<END>
+mucho mayor que un<END>
 |
 @515
 ;003FF92E{Random Shot!<END>}#14
-Random Shot!<END>
+tiro aleatorio!<END>
 |
 @516
 ;003FF93B{<END>}#2
@@ -2064,63 +2064,63 @@ Random Shot!<END>
 |
 @517
 ;003FF93C{It makes a zigzagging<END>}#23
-It makes a zigzagging<END>
+¡Hace un movimiento diagonal<END>
 |
 @518
 ;003FF952{movement that confuses<END>}#24
-movement that confuses<END>
+que puede confundir<END>
 |
 @519
 ;003FF969{your opponent and delivers<END>}#28
-your opponent and delivers<END>
+a tu oponente y le asesta<END>
 |
 @520
 ;003FF984{a mortal attack!<END>}#18
-a mortal attack!<END>
+un ataque mortal!<END>
 |
 @521
 ;003FF995{This special ball is made<END>}#27
-This special ball is made<END>
+¡Esta esfera especial está hecha<END>
 |
 @522
 ;003FF9AF{of extremely light-weight<END>}#27
-of extremely light-weight<END>
+de peso muy liviano,<END>
 |
 @523
 ;003FF9C9{material! Together, the<END>}#25
-material! Together, the<END>
+como su material! ¡juntos, de<END>
 |
 @524
 ;003FF9E1{shock waves and wind power<END>}#28
-shock waves and wind power<END>
+ondas de choque y energía eolica<END>
 |
 @525
 ;003FF9FC{spear your opponent!<END>}#22
-spear your opponent!<END>
+punzonea a tu rival!<END>
 |
 @526
 ;003FFA11{When the Speed Shot is<END>}#24
-When the Speed Shot is<END>
+¡Cuando el tiro rápido es<END>
 |
 @527
 ;003FFA28{fired from the core that<END>}#26
-fired from the core that<END>
+se lanza desde el núcleo<END>
 |
 @528
 ;003FFA41{it's matched with, it'll<END>}#26
-it's matched with, it'll<END>
+con lo que se combine, lo hará<END>
 |
 @529
 ;003FFA5A{show a destructive power<END>}#26
-show a destructive power<END>
+mostrar un poder destructivo<END>
 |
 @530
 ;003FFA73{far greater than a normal<END>}#27
-far greater than a normal<END>
+mucho mayor que un<END>
 |
 @531
 ;003FFA8D{Speed Shot!<END>}#13
-Speed Shot!<END>
+disparo veloz!<END>
 |
 @532
 ;003FFA99{<END>}#2
@@ -2128,71 +2128,71 @@ Speed Shot!<END>
 |
 @533
 ;003FFA9A{Tornado power accelerates<END>}#27
-Tornado power accelerates<END>
+¡La poder del tornado aumenta<END>
 |
 @534
 ;003FFAB4{the Speed Shot and<END>}#20
-the Speed Shot and<END>
+la velocidad del disparo<END>
 |
 @535
 ;003FFAC7{fiercely stabs your<END>}#21
-fiercely stabs your<END>
+y carga con fuerza al<END>
 |
 @536
 ;003FFADB{opponent!<END>}#11
-opponent!<END>
+oponente!<END>
 |
 @537
 ;003FFAE5{This special ball is made<END>}#27
-This special ball is made<END>
+¡Esta esfera especial está hecha<END>
 |
 @538
 ;003FFAFF{of extremely heavy<END>}#20
-of extremely heavy<END>
+de un material muy pesado!<END>
 |
 @539
 ;003FFB12{material! This sturdy<END>}#23
-material! This sturdy<END>
+¡Este resistente y<END>
 |
 @540
 ;003FFB28{glowing Strike Shot,<END>}#22
-glowing Strike Shot,<END>
+brillante disparo, se<END>
 |
 @541
 ;003FFB3D{powered by the earth's<END>}#24
-powered by the earth's<END>
+impulsa por energía terrestre,<END>
 |
 @542
 ;003FFB54{energy, blows everything<END>}#26
-energy, blows everything<END>
+que arrasa todo<END>
 |
 @543
 ;003FFB6D{to smithereens!<END>}#17
-to smithereens!<END>
+en mil pedazos!<END>
 |
 @544
 ;003FFB7D{If the Metal Shot is fired<END>}#28
-If the Metal Shot is fired<END>
+¡Sí se lanza el disparo de acero<END>
 |
 @545
 ;003FFB98{from the core that it's<END>}#25
-from the core that it's<END>
+desde el núcleo que se encuentra<END>
 |
 @546
 ;003FFBB0{matched with, it'll show a<END>}#28
-matched with, it'll show a<END>
+si coincide, se mostrará<END>
 |
 @547
 ;003FFBCB{destructive power far<END>}#23
-destructive power far<END>
+un poder destructivo mayor<END>
 |
 @548
 ;003FFBE1{greater than a normal<END>}#23
-greater than a normal<END>
+superior a lo normal<END>
 |
 @549
 ;003FFBF7{Metal Shot!<END>}#13
-Metal Shot!<END>
+de un disparo de acero!<END>
 |
 @550
 ;003FFC03{<END>}#2
@@ -2200,67 +2200,67 @@ Metal Shot!<END>
 |
 @551
 ;003FFC04{The fury of the earth<END>}#23
-The fury of the earth<END>
+¡La furia de la tierra<END>
 |
 @552
 ;003FFC1A{transforms itself into a<END>}#26
-transforms itself into a<END>
+se transforma en un<END>
 |
 @553
 ;003FFC33{gigantic tornado! Anything<END>}#28
-gigantic tornado! Anything<END>
+gigantesco tornado! ¡Cualquier<END>
 |
 @554
 ;003FFC4E{that gets in its way will<END>}#27
-that gets in its way will<END>
+cosa que se interponga en<END>
 |
 @555
 ;003FFC68{be trampled to death!<END>}#23
-be trampled to death!<END>
+será aplastado a muerte!<END>
 |
 @556
 ;003FFC7E{This special ball is made<END>}#27
-This special ball is made<END>
+¡Esta esfera especial está hecha<END>
 |
 @557
 ;003FFC98{of transparent material!<END>}#26
-of transparent material!<END>
+de un material trasparente!<END>
 |
 @558
 ;003FFCB1{This hard-to-see Strike<END>}#25
-This hard-to-see Strike<END>
+¡Este es un asalto difícil<END>
 |
 @559
 ;003FFCC9{Shot has fantastic<END>}#20
-Shot has fantastic<END>
+disparo es fantástico<END>
 |
 @560
 ;003FFCDC{accuracy!<END>}#11
-accuracy!<END>
+precisión!<END>
 |
 @561
 ;003FFCE6{If the Stealth Shot is<END>}#24
-If the Stealth Shot is<END>
+¡Si el disparo de sigilo<END>
 |
 @562
 ;003FFCFD{fired from the core that<END>}#26
-fired from the core that<END>
+se lanza desde el núcleo<END>
 |
 @563
 ;003FFD16{it's matched with, it'll<END>}#26
-it's matched with, it'll<END>
+con lo que se combine, lo hará<END>
 |
 @564
 ;003FFD2F{show a destructive power<END>}#26
-show a destructive power<END>
+mostrar un poder destructivo<END>
 |
 @565
 ;003FFD48{far greater than a normal<END>}#27
-far greater than a normal<END>
+mucho mayor que un<END>
 |
 @566
 ;003FFD62{Stealth Shot!<END>}#15
-Stealth Shot!<END>
+disparo sigiloso!<END>
 |
 @567
 ;003FFD70{<END>}#2
@@ -2268,79 +2268,79 @@ Stealth Shot!<END>
 |
 @568
 ;003FFD71{This attack, which uses a<END>}#27
-This attack, which uses a<END>
+¡Este ataque se usa en<END>
 |
 @569
 ;003FFD8B{B-Daball that is almost<END>}#25
-B-Daball that is almost<END>
+B-Daesfera, que es casí<END>
 |
 @570
 ;003FFDA3{impossible to see with the<END>}#28
-impossible to see with the<END>
+es imposible de avistar con<END>
 |
 @571
 ;003FFDBE{naked eye, will confuse<END>}#25
-naked eye, will confuse<END>
+ojo oculto, puede causar<END>
 |
 @572
 ;003FFDD6{any opponent!<END>}#15
-any opponent!<END>
+confusión al oponente!<END>
 |
 @573
 ;003FFDE4{This special ball has<END>}#23
-This special ball has<END>
+¡Esta esfera especial<END>
 |
 @574
 ;003FFDFA{ridges all along the<END>}#22
-ridges all along the<END>
+tiene cresta a lo largo<END>
 |
 @575
 ;003FFE0F{rubber part! This feature<END>}#27
-rubber part! This feature<END>
+de piezas de goma! ¡este añadido<END>
 |
 @576
 ;003FFE29{creates a strong drive<END>}#24
-creates a strong drive<END>
+crea un fuerte impacto<END>
 |
 @577
 ;003FFE40{effect! The mighty energy<END>}#27
-effect! The mighty energy<END>
+de efecto! ¡La energía poderosa<END>
 |
 @578
 ;003FFE5A{this effect produces<END>}#22
-this effect produces<END>
+este efecto produce<END>
 |
 @579
 ;003FFE6F{sparks which assault your<END>}#27
-sparks which assault your<END>
+chispas que asaltan al<END>
 |
 @580
 ;003FFE89{opponent like lightning!<END>}#26
-opponent like lightning!<END>
+oponente con truenos!<END>
 |
 @581
 ;003FFEA2{If the Spike Shot is fired<END>}#28
-If the Spike Shot is fired<END>
+¡Si se arroja un disparo púas<END>
 |
 @582
 ;003FFEBD{from the core that it's<END>}#25
-from the core that it's<END>
+desde el nucleo dónde<END>
 |
 @583
 ;003FFED5{matched with, it'll show<END>}#26
-matched with, it'll show<END>
+sí coincide con algo,<END>
 |
 @584
 ;003FFEEE{a destructive power far<END>}#25
-a destructive power far<END>
+como una fuerza destructiva<END>
 |
 @585
 ;003FFF06{greater than a normal<END>}#23
-greater than a normal<END>
+superior a lo normal<END>
 |
 @586
 ;003FFF1C{Spike Shot!<END>}#13
-Spike Shot!<END>
+del disparo púas!<END>
 |
 @587
 ;003FFF28{<END>}#2
@@ -2348,79 +2348,79 @@ Spike Shot!<END>
 |
 @588
 ;003FFF29{The powerful spark becomes<END>}#28
-The powerful spark becomes<END>
+¡La potente chispa se convierte<END>
 |
 @589
 ;003FFF44{a ball of light that<END>}#22
-a ball of light that<END>
+en una bola de luz que<END>
 |
 @590
 ;003FFF59{destroys anything that<END>}#24
-destroys anything that<END>
+destruye todo lo que<END>
 |
 @591
 ;003FFF70{gets in its way and<END>}#21
-gets in its way and<END>
+se interpone en su camino<END>
 |
 @592
 ;003FFF84{assails your opponent like<END>}#28
-assails your opponent like<END>
+asalta a tu oponente con<END>
 |
 @593
 ;003FFF9F{lightning!<END>}#12
-lightning!<END>
+truenos!<END>
 |
 @594
 ;003FFFAA{This special ball has a<END>}#25
-This special ball has a<END>
+¡Esta esfera especial<END>
 |
 @595
 ;003FFFC2{smaller B-Daball inside of<END>}#28
-smaller B-Daball inside of<END>
+es una B-Daesfera más pequeña<END>
 |
 @596
 ;003FFFDD{it! It separates from the<END>}#27
-it! It separates from the<END>
+de luz! ¡Esta se separa de<END>
 |
 @597
 ;003FFFF7{other B-Daball while it's<END>}#27
-other B-Daball while it's<END>
+otras B-Daesferas mientras,<END>
 |
 @598
 ;00400011{on its trajectory and<END>}#23
-on its trajectory and<END>
+su trayectoria sigue<END>
 |
 @599
 ;00400027{zigzags to confuse your<END>}#25
-zigzags to confuse your<END>
+en diagonal y confunde<END>
 |
 @600
 ;0040003F{opponent.<END>}#11
-opponent.<END>
+a tu adversario.<END>
 |
 @601
 ;00400049{If the Splitting Shot is<END>}#26
-If the Splitting Shot is<END>
+¡Si se lanza el disparo dividido<END>
 |
 @602
 ;00400062{fired from the core that<END>}#26
-fired from the core that<END>
+se lanza desde el núcleo<END>
 |
 @603
 ;0040007B{it's matched with, it'll<END>}#26
-it's matched with, it'll<END>
+con lo que se combine, lo hará<END>
 |
 @604
 ;00400094{show a destructive power<END>}#26
-show a destructive power<END>
+mostrar un poder destructivo<END>
 |
 @605
 ;004000AD{far greater than a normal<END>}#27
-far greater than a normal<END>
+mucho mayor que un<END>
 |
 @606
 ;004000C7{Double Shot!<END>}#14
-Double Shot!<END>
+disparo doble!<END>
 |
 @607
 ;004000D4{<END>}#2
@@ -2428,79 +2428,79 @@ Double Shot!<END>
 |
 @608
 ;004000D5{This is a speedy attack<END>}#25
-This is a speedy attack<END>
+¡Este es un ataque rápido<END>
 |
 @609
 ;004000ED{where the ball splits into<END>}#28
-where the ball splits into<END>
+donde la esfera se divide<END>
 |
 @610
 ;00400108{two after it's fired, and<END>}#27
-two after it's fired, and<END>
+dos segundos antes de dispararlo<END>
 |
 @611
 ;00400122{then recombines into one<END>}#26
-then recombines into one<END>
+y luego se vuelve a unir<END>
 |
 @612
 ;0040013B{ball right before it hits<END>}#27
-ball right before it hits<END>
+en uno solo la esfera antes<END>
 |
 @613
 ;00400155{the opponent.<END>}#15
-the opponent.<END>
+de golpear al rival.<END>
 |
 @614
 ;00400163{This special ball has both<END>}#28
-This special ball has both<END>
+¡Esta esfera especial tiene ambas cosas<END>
 |
 @615
 ;0040017E{speed and power features!<END>}#27
-speed and power features!<END>
+velocidad como potencia,<END>
 |
 @616
 ;00400198{The bright ball of light<END>}#26
-The bright ball of light<END>
+esa brillante bola de luz<END>
 |
 @617
 ;004001B1{is gently rocked in an<END>}#24
-is gently rocked in an<END>
+se mece suavemente en una<END>
 |
 @618
 ;004001C8{undulating wave before<END>}#24
-undulating wave before<END>
+ola ondulante de<END>
 |
 @619
 ;004001DF{whamming into your<END>}#20
-whamming into your<END>
+choque que pega a<END>
 |
 @620
 ;004001F2{opponent!<END>}#11
-opponent!<END>
+tu oponente!<END>
 |
 @621
 ;004001FC{If the Impact Shot is<END>}#23
-If the Impact Shot is<END>
+¡Sí el disparo de impacto<END>
 |
 @622
 ;00400212{fired from the core that<END>}#26
-fired from the core that<END>
+se lanza desde el núcleo<END>
 |
 @623
 ;0040022B{it's matched with, it'll<END>}#26
-it's matched with, it'll<END>
+con lo que se combine, lo hará<END>
 |
 @624
 ;00400244{show a destructive power<END>}#26
-show a destructive power<END>
+mostrar un poder destructivo<END>
 |
 @625
 ;0040025D{far greater than a normal<END>}#27
-far greater than a normal<END>
+mucho mayor que un<END>
 |
 @626
 ;00400277{Impact Shot!<END>}#14
-Impact Shot!<END>
+disparo de impacto!<END>
 |
 @627
 ;00400284{<END>}#2
@@ -2508,75 +2508,75 @@ Impact Shot!<END>
 |
 @628
 ;00400285{The shock waves produced<END>}#26
-The shock waves produced<END>
+¡Las ondas de choque generadas<END>
 |
 @629
 ;0040029E{by huge undulations curve<END>}#27
-by huge undulations curve<END>
+por una curva de ondulaciones<END>
 |
 @630
 ;004002B8{dramatically and assault<END>}#26
-dramatically and assault<END>
+de forma dramática y agrede<END>
 |
 @631
 ;004002D1{your opponent!<END>}#16
-your opponent!<END>
+a tu oponente!<END>
 |
 @632
 ;004002E0{This special ball has both<END>}#28
-This special ball has both<END>
+¡Esta esfera especial tiene ambas cosas<END>
 |
 @633
 ;004002FB{the features of the Drive<END>}#27
-the features of the Drive<END>
+las características de guiado<END>
 |
 @634
 ;00400315{Shot and the Stealth Shot!<END>}#28
-Shot and the Stealth Shot!<END>
+del disparo y el tiro sigiloso!<END>
 |
 @635
 ;00400330{This mortal attack works<END>}#26
-This mortal attack works<END>
+¡Este ataque mortal funciona<END>
 |
 @636
 ;00400349{by sending out high-speed,<END>}#28
-by sending out high-speed,<END>
+mediante la alta velocidad,<END>
 |
 @637
 ;00400364{blue flames that will<END>}#23
-blue flames that will<END>
+las llamas azules que<END>
 |
 @638
 ;0040037A{definitely hit your<END>}#21
-definitely hit your<END>
+van a impactar contra<END>
 |
 @639
 ;0040038E{opponent!<END>}#11
-opponent!<END>
+tu oponente!<END>
 |
 @640
 ;00400398{If the Stealth Drive Shot<END>}#27
-If the Stealth Drive Shot<END>
+¡Sí el disparo de impacto<END>
 |
 @641
 ;004003B2{is fired from the core <END>}#25
-is fired from the core <END>
+es arrojado desde el núcleo<END>
 |
 @642
 ;004003CA{that it's matched with,<END>}#25
-that it's matched with,<END>
+que se combinan con,<END>
 |
 @643
 ;004003E2{it'll show a destructive<END>}#26
-it'll show a destructive<END>
+el que se ve un efecto destructivo<END>
 |
 @644
 ;004003FB{power far greater than a<END>}#26
-power far greater than a<END>
+del poder mucho mayor que<END>
 |
 @645
 ;00400414{normal Stealth Drive Shot!<END>}#28
-normal Stealth Drive Shot!<END>
+disparo dirigido de impacto!<END>
 |
 @646
 ;0040042F{<END>}#2
@@ -2584,71 +2584,71 @@ normal Stealth Drive Shot!<END>
 |
 @647
 ;00400430{The attack of the high-<END>}#25
-The attack of the high-<END>
+¡El ataque de la alta<END>
 |
 @648
 ;00400448{speed blue flames will<END>}#24
-speed blue flames will<END>
+llamas azules de velocidad<END>
 |
 @649
 ;0040045F{blow your opponent to<END>}#23
-blow your opponent to<END>
+deja a tu rival debilitado<END>
 |
 @650
 ;00400475{smithereens before they<END>}#25
-smithereens before they<END>
+en mil pedazos antes que ellos<END>
 |
 @651
 ;0040048D{know what hit 'em.<END>}#20
-know what hit 'em.<END>
+se den cuenta eso.<END>
 |
 @652
 ;004004A0{This special ball<END>}#19
-This special ball<END>
+¡Esta esfera especial<END>
 |
 @653
 ;004004B2{replicates itself after<END>}#25
-replicates itself after<END>
+se duplica a si misma<END>
 |
 @654
 ;004004CA{it's been fired! It makes<END>}#27
-it's been fired! It makes<END>
+cuando se dispara! ¡Hace que<END>
 |
 @655
 ;004004E4{a double of itself while<END>}#26
-a double of itself while<END>
+un doble de si mismo mientras<END>
 |
 @656
 ;004004FD{cloaked in smoke and<END>}#22
-cloaked in smoke and<END>
+se cubre de humo y<END>
 |
 @657
 ;00400512{attacks your opponent!<END>}#24
-attacks your opponent!<END>
+ataca a tu oponente!<END>
 |
 @658
 ;00400529{If the Break Shot is fired<END>}#28
-If the Break Shot is fired<END>
+¡Si se lanza el disparo de quiebre<END>
 |
 @659
 ;00400544{from the core that it's<END>}#25
-from the core that it's<END>
+desde el núcleo,<END>
 |
 @660
 ;0040055C{matched with, it'll show a<END>}#28
-matched with, it'll show a<END>
+si coincide, con otro se<END>
 |
 @661
 ;00400577{destructive power far<END>}#23
-destructive power far<END>
+mostrará un poder destructivo<END>
 |
 @662
 ;0040058D{greater than a normal<END>}#23
-greater than a normal<END>
+superior a lo normal que<END>
 |
 @663
 ;004005A3{Break Shot!<END>}#13
-Break Shot!<END>
+el disparo de quiebre!<END>
 |
 @664
 ;004005AF{<END>}#2
@@ -2656,115 +2656,115 @@ Break Shot!<END>
 |
 @665
 ;004005B0{After the replication,<END>}#24
-After the replication,<END>
+Tras la replicación,<END>
 |
 @666
 ;004005C7{concealed by pink smoke,<END>}#26
-concealed by pink smoke,<END>
+ocultado por un humo rosado,<END>
 |
 @667
 ;004005E0{they reunite and slam into<END>}#28
-they reunite and slam into<END>
+se encuentran y chocan a<END>
 |
 @668
 ;004005FB{your opponent!<END>}#16
-your opponent!<END>
+tu adversario!<END>
 |
 @669
 ;0040060A{The shock wave caused by<END>}#26
-The shock wave caused by<END>
+¡La onda de choque es<END>
 |
 @670
 ;00400623{simultaneously firing two<END>}#27
-simultaneously firing two<END>
+provocada por disparos dobles<END>
 |
 @671
 ;0040063D{Speed Shots smashes your<END>}#26
-Speed Shots smashes your<END>
+de alta velocidad que dejan<END>
 |
 @672
 ;00400656{opponent to pieces!<END>}#21
-opponent to pieces!<END>
+sin aliento al rival!<END>
 |
 @673
 ;0040066A{The gigantic tornado<END>}#22
-The gigantic tornado<END>
+¡El gigantesco tornado<END>
 |
 @674
 ;0040067F{caused by simultaneously<END>}#26
-caused by simultaneously<END>
+se lanza en simultaneo a<END>
 |
 @675
 ;00400698{firing two Speed Shots<END>}#24
-firing two Speed Shots<END>
+los disparos dobles,<END>
 |
 @676
 ;004006AF{knocks everything over and<END>}#28
-knocks everything over and<END>
+tirando todo al suelo<END>
 |
 @677
 ;004006CA{blows your opponent to<END>}#24
-blows your opponent to<END>
+deja a tu rival fuera<END>
 |
 @678
 ;004006E1{smithereens!<END>}#14
-smithereens!<END>
+de combate total!<END>
 |
 @679
 ;004006EE{Intense B-Daspirit<END>}#20
-Intense B-Daspirit<END>
+¡Este B-daespíritu intenso<END>
 |
 @680
 ;00400701{produces fierce lightning,<END>}#28
-produces fierce lightning,<END>
+lanza relámpagos intensos,<END>
 |
 @681
 ;0040071C{which wraps itself around<END>}#27
-which wraps itself around<END>
+y se enroca alrededor de<END>
 |
 @682
 ;00400736{your B-Daball! It blasts<END>}#26
-your B-Daball! It blasts<END>
+la B-Daesfera! ¡Se abre<END>
 |
 @683
 ;0040074F{its way toward your<END>}#21
-its way toward your<END>
+paso a toda velocidad<END>
 |
 @684
 ;00400763{opponent! This is Spade's<END>}#27
-opponent! This is Spade's<END>
+contra tu rival! ¡Este es un disparo<END>
 |
 @685
 ;0040077D{special shot!<END>}#15
-special shot!<END>
+especial de Spade!<END>
 |
 @686
 ;0040078B{Fierce B-Daspirit splits<END>}#26
-Fierce B-Daspirit splits<END>
+¡La fuerza de B-daespíritu se divide<END>
 |
 @687
 ;004007A4{your ball into a ton of<END>}#25
-your ball into a ton of<END>
+en una esfera amontonando las<END>
 |
 @688
 ;004007BC{balls! These balls then<END>}#25
-balls! These balls then<END>
+esferas! ¡A continuación<END>
 |
 @689
 ;004007D4{line up in a row and<END>}#22
-line up in a row and<END>
+se agrupan en fila<END>
 |
 @690
 ;004007E9{charge at your opponent!<END>}#26
-charge at your opponent!<END>
+y cargan contra tu rival!<END>
 |
 @691
 ;00400802{This is Club's special<END>}#24
-This is Club's special<END>
+¡Este es un disparo<END>
 |
 @692
 ;00400819{shot!<END>}#7
-shot!<END>
+especial de Club!<END>
 |
 @693
 ;0040081F{<END>}#2
@@ -2772,51 +2772,51 @@ shot!<END>
 |
 @694
 ;00400820{This special attack allows<END>}#28
-This special attack allows<END>
+¡Este ataque especial permite<END>
 |
 @695
 ;0040083B{you to collect the<END>}#20
-you to collect the<END>
+que recojas las<END>
 |
 @696
 ;0040084E{B-Daballs in your zone<END>}#24
-B-Daballs in your zone<END>
+B-Daesferas de la zona<END>
 |
 @697
 ;00400865{automatically!<END>}#16
-automatically!<END>
+automáticamente!<END>
 |
 @698
 ;00400874{The wind caused by<END>}#20
-The wind caused by<END>
+¡El viento causado por<END>
 |
 @699
 ;00400887{B-Daspirit produces<END>}#21
-B-Daspirit produces<END>
+el B-Daespíritu produce<END>
 |
 @700
 ;0040089B{friction, which then<END>}#22
-friction, which then<END>
+fricción, que a su vez<END>
 |
 @701
 ;004008B0{starts a fire! It moves in<END>}#28
-starts a fire! It moves in<END>
+arroja fuego! ¡Este ataque<END>
 |
 @702
 ;004008CB{a zigzag fashion toward<END>}#25
-a zigzag fashion toward<END>
+va en diagonal hacia<END>
 |
 @703
 ;004008E3{your opponent and confuses<END>}#28
-your opponent and confuses<END>
+tu oponente y lo confunde!<END>
 |
 @704
 ;004008FE{them! This is Heart's<END>}#23
-them! This is Heart's<END>
+¡Este es un disparo<END>
 |
 @705
 ;00400914{special shot!<END>}#15
-special shot!<END>
+especial de Heart!<END>
 |
 @706
 ;00400922{<END>}#2
@@ -2824,39 +2824,39 @@ special shot!<END>
 |
 @707
 ;00400923{This special attack allows<END>}#28
-This special attack allows<END>
+¡Este ataque especial permite<END>
 |
 @708
 ;0040093E{you to collect the<END>}#20
-you to collect the<END>
+que recojas las<END>
 |
 @709
 ;00400951{B-Daballs in your zone<END>}#24
-B-Daballs in your zone<END>
+B-Daesferas de la zona<END>
 |
 @710
 ;00400968{automatically!<END>}#16
-automatically!<END>
+automáticamente!<END>
 |
 @711
 ;00400977{B-Daspirit and the power<END>}#26
-B-Daspirit and the power<END>
+B-Daespíritu y el poder<END>
 |
 @712
 ;00400990{of the earth unite to<END>}#23
-of the earth unite to<END>
+de la tierra se entrelazan<END>
 |
 @713
 ;004009A6{produce cross-like lights!<END>}#28
-produce cross-like lights!<END>
+para crear cruces de luz!<END>
 |
 @714
 ;004009C1{This is Diamond's special<END>}#27
-This is Diamond's special<END>
+¡Este es un disparo<END>
 |
 @715
 ;004009DB{shot!<END>}#7
-shot!<END>
+especial de Diamond!<END>
 |
 @716
 ;004009E1{<END>}#2
@@ -2864,71 +2864,71 @@ shot!<END>
 |
 @717
 ;004009E2{This special attack allows<END>}#28
-This special attack allows<END>
+¡Este ataque especial permite<END>
 |
 @718
 ;004009FD{you to collect the<END>}#20
-you to collect the<END>
+que recojas las<END>
 |
 @719
 ;00400A10{B-Daballs in your zone<END>}#24
-B-Daballs in your zone<END>
+B-Daesferas de la zona<END>
 |
 @720
 ;00400A27{automatically!<END>}#16
-automatically!<END>
+automáticamente!<END>
 |
 @721
 ;00400A36{Strong B-Daspirit produces<END>}#28
-Strong B-Daspirit produces<END>
+¡Este fuerte B-Daespíritu produce<END>
 |
 @722
 ;00400A51{an intense ball of light,<END>}#27
-an intense ball of light,<END>
+una intensa esfera de luz,<END>
 |
 @723
 ;00400A6B{which confuses your<END>}#21
-which confuses your<END>
+que causa confusión a<END>
 |
 @724
 ;00400A7F{opponent with its zigzag<END>}#26
-opponent with its zigzag<END>
+tu oponente, este va en<END>
 |
 @725
 ;00400A98{movement! This is Joker's<END>}#27
-movement! This is Joker's<END>
+diagonal! ¡Este es un disparo<END>
 |
 @726
 ;00400AB2{special shot!<END>}#15
-special shot!<END>
+especial de Joker!<END>
 |
 @727
 ;00400AC0{B-Daspirit gathers up all<END>}#27
-B-Daspirit gathers up all<END>
+¡El B-Daespíritu reune toda<END>
 |
 @728
 ;00400ADA{the evil light to create<END>}#26
-the evil light to create<END>
+su luz oscura para crear<END>
 |
 @729
 ;00400AF3{the cross of darkness!<END>}#24
-the cross of darkness!<END>
+una cruz de oscuridad!<END>
 |
 @730
 ;00400B0A{It zigzags all over the<END>}#25
-It zigzags all over the<END>
+¡Se desplaza en diagonal<END>
 |
 @731
 ;00400B22{field and confuses your<END>}#25
-field and confuses your<END>
+por el campo y confunde a<END>
 |
 @732
 ;00400B3A{opponent! This is <END>}#20
-opponent! This is <END>
+tu oponente! ¡Este es un disparo<END>
 |
 @733
 ;00400B4D{Badmada's special shot!<END>}#25
-Badmada's special shot!<END>
+especial de Badmada!<END>
 |
 @734
 ;00400B65{<END>}#2
@@ -2936,191 +2936,191 @@ Badmada's special shot!<END>
 |
 @735
 ;00400B66{This special attack allows<END>}#28
-This special attack allows<END>
+¡Este ataque especial permite<END>
 |
 @736
 ;00400B81{you to collect the<END>}#20
-you to collect the<END>
+que recojas las<END>
 |
 @737
 ;00400B94{B-Daballs in your zone<END>}#24
-B-Daballs in your zone<END>
+B-Daesferas de la zona<END>
 |
 @738
 ;00400BAB{automatically!<END>}#16
-automatically!<END>
+automáticamente!<END>
 |
 @739
 ;00400BBA{The B-Daball uses intense<END>}#27
-The B-Daball uses intense<END>
+¡La B-Daesfera produce<END>
 |
 @740
 ;00400BD4{tornado power to zigzag<END>}#25
-tornado power to zigzag<END>
+el poder de tornado en diagonal<END>
 |
 @741
 ;00400BEC{toward your opponent! This<END>}#28
-toward your opponent! This<END>
+contra tu adversario! ¡Este es un disparo<END>
 |
 @742
 ;00400C07{is Fornan's special shot!<END>}#27
-is Fornan's special shot!<END>
+especial de fornan!<END>
 |
 @743
 ;00400C21{The bright light emanating<END>}#28
-The bright light emanating<END>
+¡La luz brillante que emana<END>
 |
 @744
 ;00400C3C{from the Legend Blaster<END>}#25
-from the Legend Blaster<END>
+de la pistola legendaria,<END>
 |
 @745
 ;00400C54{gathers on the Legend<END>}#23
-gathers on the Legend<END>
+se reune con la rúnica<END>
 |
 @746
 ;00400C6A{Sight and creates a huge<END>}#26
-Sight and creates a huge<END>
+se fusiona y crea una<END>
 |
 @747
 ;00400C83{ball of light!<END>}#16
-ball of light!<END>
+poderosa esfera de luz!<END>
 |
 @748
 ;00400C92{The strong beam of light<END>}#26
-The strong beam of light<END>
+¡El intenso haz de luz<END>
 |
 @749
 ;00400CAB{emanating from the beak<END>}#25
-emanating from the beak<END>
+que emana de la punta del gatillo<END>
 |
 @750
 ;00400CC3{burns your opponent up!<END>}#25
-burns your opponent up!<END>
+chamusca a tu rival!<END>
 |
 @751
 ;00400CDB{It absorbs star light and<END>}#27
-It absorbs star light and<END>
+¡Absorbe luz de las estrellas<END>
 |
 @752
 ;00400CF5{creates a cross of light<END>}#26
-creates a cross of light<END>
+y crea una cruz brillante<END>
 |
 @753
 ;00400D0E{which blasts away at your<END>}#27
-which blasts away at your<END>
+que ataca sin piedad a<END>
 |
 @754
 ;00400D28{opponent!<END>}#11
-opponent!<END>
+tu oponente!<END>
 |
 @755
 ;00400D32{The light from its front<END>}#26
-The light from its front<END>
+¡La luz de la parte delantera<END>
 |
 @756
 ;00400D4B{teeth transforms itself<END>}#25
-teeth transforms itself<END>
+se transforma en dientes<END>
 |
 @757
 ;00400D63{into lightning and attacks<END>}#28
-into lightning and attacks<END>
+en rayos y ataques hacia<END>
 |
 @758
 ;00400D7E{your opponent!<END>}#16
-your opponent!<END>
+tu adversario!<END>
 |
 @759
 ;00400D8D{When the level of magic<END>}#25
-When the level of magic<END>
+¡Cuando el nivel de magia<END>
 |
 @760
 ;00400DA5{power is maximized, it<END>}#24
-power is maximized, it<END>
+es maximizado,<END>
 |
 @761
 ;00400DBC{turns itself into a bright<END>}#28
-turns itself into a bright<END>
+se convierte en un brillante<END>
 |
 @762
 ;00400DD7{ball of light and hits<END>}#24
-ball of light and hits<END>
+esfera de luz que impacta a<END>
 |
 @763
 ;00400DEE{your opponent!<END>}#16
-your opponent!<END>
+tu adversario!<END>
 |
 @764
 ;00400DFD{It attacks by confusing<END>}#25
-It attacks by confusing<END>
+¡Ataca creando confusión<END>
 |
 @765
 ;00400E15{your opponent with tiger<END>}#26
-your opponent with tiger<END>
+a tu rival con el aullido<END>
 |
 @766
 ;00400E2E{growls and zigzag<END>}#19
-growls and zigzag<END>
+de tigre, se mueve en<END>
 |
 @767
 ;00400E40{movements!<END>}#12
-movements!<END>
+diagonal!<END>
 |
 @768
 ;00400E4B{Strong bright lights come<END>}#27
-Strong bright lights come<END>
+¡Empieza a brillar luces<END>
 |
 @769
 ;00400E65{together and form<END>}#19
-together and form<END>
+que se junta y se forman<END>
 |
 @770
 ;00400E77{themselves into a cross!<END>}#26
-themselves into a cross!<END>
+cruces en el campo!<END>
 |
 @771
 ;00400E90{If it hits your opponent,<END>}#27
-If it hits your opponent,<END>
+¡Si golpeas a tu rival,<END>
 |
 @772
 ;00400EAA{their agility will be<END>}#23
-their agility will be<END>
+su velocidad y agilidad<END>
 |
 @773
 ;00400EC0{hindered!<END>}#11
-hindered!<END>
+se verá mermada!<END>
 |
 @774
 ;00400ECA{Boost Magnum<END>}#14
-Boost Magnum<END>
+Inpu. Magnum<END>
 |
 @775
 ;00400ED7{Boost Magnum<END>}#14
-Boost Magnum<END>
+Inpu. Magnum<END>
 |
 @776
 ;00400EE4{Shadow Flare<END>}#14
-Shadow Flare<END>
+Fuego Sombra<END>
 |
 @777
 ;00400EF1{Shadow Flare<END>}#14
-Shadow Flare<END>
+Fuego Sombra<END>
 |
 @778
 ;00400EFE{Burning Cannon<END>}#16
-Burning Cannon<END>
+Cañón Ascuas<END>
 |
 @779
 ;00400F0D{Brning Cannon<END>}#15
-Brning Cannon<END>
+Cañón Ascuas<END>
 |
 @780
 ;00400F1B{Burning Magnum<END>}#16
-Burning Magnum<END>
+Flama Magnum<END>
 |
 @781
 ;00400F2A{Brning Magnum<END>}#15
-Brning Magnum<END>
+Flama Magnum<END>
 |
 @782
 ;00400F38{Mega Tornado<END>}#14
@@ -3132,55 +3132,55 @@ Mega Tornado<END>
 |
 @784
 ;00400F52{Rising Stream<END>}#15
-Rising Stream<END>
+Rayo Mejora<END>
 |
 @785
 ;00400F60{Rising Stream<END>}#15
-Rising Stream<END>
+Rayo Mejora<END>
 |
 @786
 ;00400F6E{Chrome Impact Slam<END>}#20
-Chrome Impact Slam<END>
+Cuerpo Impacto<END>
 |
 @787
 ;00400F81{Chrome Impact<END>}#15
-Chrome Impact<END>
+Impacto Cromo<END>
 |
 @788
 ;00400F8F{Break Tornado<END>}#15
-Break Tornado<END>
+Tornado Giro<END>
 |
 @789
 ;00400F9D{Break Tornado<END>}#15
-Break Tornado<END>
+Tornado Giro<END>
 |
 @790
 ;00400FAB{Helio Fias<END>}#12
-Helio Fias<END>
+Gas Helio<END>
 |
 @791
 ;00400FB6{Helio Fias<END>}#12
-Helio Fias<END>
+Gas Helio<END>
 |
 @792
 ;00400FC1{Gigantic Grenade<END>}#18
-Gigantic Grenade<END>
+Granada Mega<END>
 |
 @793
 ;00400FD2{Gigantic Gren<END>}#15
-Gigantic Gren<END>
+Gren Gigante<END>
 |
 @794
 ;00400FE0{Light Twin Blades<END>}#19
-Light Twin Blades<END>
+Cuchillas de luz<END>
 |
 @795
 ;00400FF2{Twin Blades<END>}#13
-Twin Blades<END>
+Cuchillas duales<END>
 |
 @796
 ;00400FFE{Swift Slash<END>}#13
-Swift Slash<END>
+Tajo Veloz<END>
 |
 @797
 ;0040100A{Swift Slash<END>}#13

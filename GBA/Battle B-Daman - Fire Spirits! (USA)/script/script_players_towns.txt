@@ -112,7 +112,7 @@ Fornan<END>
 |
 @29
 ;003BFC6F{Cowboy<END>}#8
-Cowboy<END>
+Vaquero<END>
 |
 @30
 ;003BFC76{Masked<END>}#8
@@ -120,7 +120,7 @@ Masked<END>
 |
 @31
 ;003BFC7D{Dogman<END>}#8
-Dogman<END>
+Hombre perro<END>
 |
 @32
 ;003BFC84{Masked<END>}#8
@@ -160,7 +160,7 @@ Octodude<END>
 |
 @41
 ;003BFCCA{Salesperson<END>}#13
-Vendedor<END>
+Salesperson<END>
 |
 @42
 ;003BFCD6{TP<END>}#4
@@ -256,19 +256,19 @@ Cat Cafe<END>
 |
 @65
 ;003BFD84{Town Entrance<END>}#15
-Town Entrance<END>
+Pbl. Cowntune<END>
 |
 @66
 ;003BFD92{Saloon<END>}#8
-Saloon<END>
+Bar<END>
 |
 @67
 ;003BFD99{Outskirts<END>}#11
-Outskirts<END>
+Salida<END>
 |
 @68
 ;003BFDA3{Parts Shop<END>}#12
-Parts Shop<END>
+Tnd. de Piezas<END>
 |
 @69
 ;003BFDAE{Town Entrance<END>}#15
@@ -280,11 +280,11 @@ B-Center<END>
 |
 @71
 ;003BFDC5{Cemetery<END>}#10
-Cemetery<END>
+Cementerio<END>
 |
 @72
 ;003BFDCE{Parts Shop<END>}#12
-Parts Shop<END>
+Tnd. de Piezas<END>
 |
 @73
 ;003BFDD9{Main Street<END>}#13
@@ -316,7 +316,7 @@ Bronze Area<END>
 |
 @80
 ;003BFE27{Parts Shop<END>}#12
-Parts Shop<END>
+Tnd. de Piezas<END>
 |
 @81
 ;003BFE32{Town Entrance<END>}#15
@@ -336,7 +336,7 @@ Waiting Room<END>
 |
 @85
 ;003BFE63{Parts Shop<END>}#12
-Parts Shop<END>
+Tnd. de Piezas<END>
 |
 @86
 ;003BFE6E{Ruins Entry<END>}#13
@@ -368,7 +368,7 @@ Coliseum(In)<END>
 |
 @93
 ;003BFEB6{Parts Shop<END>}#12
-Parts Shop<END>
+Tnd. de Piezas<END>
 |
 @94
 ;003BFEC1{At Armada's<END>}#13
@@ -376,7 +376,7 @@ At Armada's<END>
 |
 @95
 ;003BFECD{Parts Shop<END>}#12
-Parts Shop<END>
+Tnd. de Piezas<END>
 |
 @96
 ;003BFED8{Square<END>}#8
@@ -408,7 +408,7 @@ a corridor<END>
 |
 @103
 ;003BFF20{Parts Shop<END>}#12
-Parts Shop<END>
+Tnd. de Piezas<END>
 |
 @104
 ;003BFF2B{Island Entry<END>}#14

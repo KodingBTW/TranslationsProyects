@@ -1,0 +1,131 @@
+org $FEDC
+
+$FEDC:
+	LDX #$00
+	JSR $FFE0
+	LDX $0770
+	JMP $8004
+$FEE7:
+	TXA
+	PHA
+	LDX #$01
+	JSR $FFE0
+	PLA
+	TAX
+	LDA #$D2
+	STA $D6
+	LDA #$80
+	STA $D7
+	LDY #$00
+	INX
+$FEFB:
+	DEX
+	BEQ $FF0D
+	CLC
+	LDA PointersTable,Y
+	INY
+	ADC $D6
+	STA $D6
+	BCC $FEFB
+	INC $D7
+	BCS $FEFB
+$FF0D:
+	LDA #$00
+	STA $0741
+	STA $0740
+	STA $06DF
+	STA $0744
+	STA $0758
+	LDX #$06
+	JMP $FFE0
+
+$FF23:
+	LDX #$01
+	JSR $FFE0
+	LDA #$00
+	STA $0743
+
+$FF2D:
+	LDX #$03
+	LDA #$00
+	STA $0742
+	STA $0758
+	JSR $FF97
+	BCC $FF4D
+	LDA #$08
+	STA $0742
+	JSR $FF97
+	BCC $FF4D
+	LDA #$10
+	STA $0742
+	LDX #$05
+
+$FF4D:
+	JSR $FF97
+	ROL $0758
+	DEX
+	BNE $FF4D
+	CLC
+	LDA $0758
+	ADC $0742
+	TAX
+	LDA Dictionary,X
+	LDY $0743
+	INC $0743
+	STA $0744,Y
+	CMP #$20
+	BEQ $FF72
+	CMP #$0A
+	BNE $FF2D
+$FF72:
+	STA $0758
+	LDA #$00
+	STA $0744,Y
+	DEC $0743
+	LDX #$06
+	JSR $FFE0
+	RTS
+
+$FF83:
+	JSR $FF23
+	LDX $0743
+	DEX
+$FF8A:
+	LDA $0744,X
+	JSR $FACD
+	STA $0744,X
+	DEX
+	BPL $FF8A
+	RTS
+
+$FF97:
+	DEC $0740
+	BPL $FFAC
+	LDY $0741
+	LDA ($D6),Y  ; Read text
+	STA $073F
+	INC $0741
+	LDA #$07
+	STA $0740
+$FFAC:
+	ROL $073F
+	RTS
+
+				   
+org $8001
+Dictionary:
+    db $20,$45,$54,$4F,$41,$49,$4E,$52,$53,$48,$0A,$4C,$59,$43,$42,$55
+    db $44,$47,$4D,$50,$46,$27,$4B,$2C,$57,$21,$26,$2E,$56,$4A,$3A,$58
+    db $31,$2D,$3F,$30,$32,$35,$37,$34,$39,$36,$5A,$24,$33,$38,$2B,$3D
+	
+PointersTable:
+    db $0B,$1E,$20,$26,$20,$21,$1C,$1E,$20,$1E,$09,$1A,$15,$26,$26,$24
+    db $1C,$23,$31,$20,$25,$0A,$21,$1A,$20,$15,$21,$29,$23,$09,$1E,$2D
+    db $19,$26,$22,$1B,$1E,$05,$08,$0A,$0B,$04,$06,$06,$06,$07,$07,$04
+    db $09,$07,$05,$09,$09,$09,$0B,$0A,$09,$0B,$0B,$09,$0C,$0A,$0A,$0A
+    db $0C,$04,$22,$26,$3F,$35,$04,$06,$07,$41,$08,$05,$07,$16,$28,$2F
+    db $19,$05,$04,$07,$1C,$12,$0B,$21,$1C,$1F,$20,$07,$07,$04,$24,$1E
+    db $32,$2A,$1D,$03,$0C,$0C,$0C,$0B,$0A,$0B,$09,$0B,$0C,$0C,$09,$08
+    db $09,$0A,$09,$0C,$0C,$0C,$0B,$0B,$0C,$0C,$09,$09,$0C,$0B,$0D,$09
+    db $0C,$09,$0A,$09,$28,$2E,$1C,$1D,$21,$20,$18,$2C,$1F,$43,$15,$18
+    db $37,$19,$22,$33

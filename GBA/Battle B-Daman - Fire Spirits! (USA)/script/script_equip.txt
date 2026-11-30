@@ -1,6 +1,6 @@
 @1
 ;003FBCB1{Remove<END>}#7
-Quitar<END>
+Remove<END>
 |
 @2
 ;003FBCB8{Visor<END>}#7
@@ -8,51 +8,51 @@ Visor<END>
 |
 @3
 ;003FBCBE{Mag.<END>}#6
-Recám.<END>
+Mag.<END>
 |
 @4
 ;003FBCC3{Body<END>}#6
-Cuerpo<END>
+Body<END>
 |
 @5
 ;003FBCC8{Back<END>}#6
-Espalda<END>
+Back<END>
 |
 @6
 ;003FBCCD{L-S.Pad<END>}#9
-Hmbr I<END>
+L-S.Pad<END>
 |
 @7
 ;003FBCD5{R-S.Pad<END>}#9
-Hmbr D<END>
+R-S.Pad<END>
 |
 @8
 ;003FBCDD{L Arm<END>}#7
-Brazo I<END>
+L Arm<END>
 |
 @9
 ;003FBCE3{R Arm<END>}#7
-Brazo D<END>
+R Arm<END>
 |
 @10
 ;003FBCE9{FOOT<END>}#6
-Pie<END>
+FOOT<END>
 |
 @11
 ;003FBCEE{Heel<END>}#6
-Talón<END>
+Heel<END>
 |
 @12
 ;003FBCF3{S-Shot<END>}#8
-D. Esp.<END>
+S-Shot<END>
 |
 @13
 ;003FBCFA{Trigger<END>}#9
-Gatillo<END>
+Trigger<END>
 |
 @14
 ;003FBD02{Core<END>}#6
-Núcleo<END>
+Core<END>
 |
 @15
 ;003FBD07{Visor<END>}#7
@@ -60,47 +60,47 @@ Visor<END>
 |
 @16
 ;003FBD0D{Mag.<END>}#6
-Recámara<END>
+Mag.<END>
 |
 @17
 ;003FBD12{Body<END>}#6
-Cuerpo<END>
+Body<END>
 |
 @18
 ;003FBD17{Back<END>}#6
-Espalda<END>
+Back<END>
 |
 @19
 ;003FBD1C{L-S.Pad<END>}#9
-Hmbr I<END>
+L-S.Pad<END>
 |
 @20
 ;003FBD24{R-S.Pad<END>}#9
-Hmbr D<END>
+R-S.Pad<END>
 |
 @21
 ;003FBD2C{L Arm<END>}#7
-Brazo I<END>
+L Arm<END>
 |
 @22
 ;003FBD32{R Arm<END>}#7
-Brazo D<END>
+R Arm<END>
 |
 @23
 ;003FBD38{FOOT<END>}#6
-Pie<END>
+FOOT<END>
 |
 @24
 ;003FBD3D{Heel<END>}#6
-Talón<END>
+Heel<END>
 |
 @25
 ;003FBD42{S-Shot<END>}#8
-D Especial<END>
+S-Shot<END>
 |
 @26
 ;003FBD49{Custom<END>}#8
-Perfil<END>
+Custom<END>
 |
 @27
 ;003FBD50{Orig.<END>}#7
@@ -108,7 +108,7 @@ Orig.<END>
 |
 @28
 ;003FBD56{Event<END>}#7
-Evento<END>
+Event<END>
 |
 @29
 ;003FBD5C{Yamato<END>}#8
@@ -168,7 +168,7 @@ Tommi<END>
 |
 @43
 ;003FBDAB{Meowmigos<END>}#11
-Miaumigos<END>
+Meowmigos<END>
 |
 @44
 ;003FBDB5{Gunnos<END>}#8
@@ -228,19 +228,19 @@ Fornan<END>
 |
 @58
 ;003FBE0E{Event<END>}#7
-Evento<END>
+Event<END>
 |
 @59
 ;003FBE14{Event<END>}#7
-Evento<END>
+Event<END>
 |
 @60
 ;003FBE1A{Event<END>}#7
-Evento<END>
+Event<END>
 |
 @61
 ;003FBE20{Event<END>}#7
-Evento<END>
+Event<END>
 |
 @62
 ;003FBE26{Visor<END>}#7
@@ -248,47 +248,47 @@ Visor<END>
 |
 @63
 ;003FBE2C{Magazine<END>}#10
-Recám.<END>
+Magazine<END>
 |
 @64
 ;003FBE35{Body<END>}#6
-Cuerpo<END>
+Body<END>
 |
 @65
 ;003FBE3A{Back<END>}#6
-Espalda<END>
+Back<END>
 |
 @66
 ;003FBE3F{L-S.Pad<END>}#9
-Hmbr I<END>
+L-S.Pad<END>
 |
 @67
 ;003FBE47{R-S.Pad<END>}#9
-Hmbr D<END>
+R-S.Pad<END>
 |
 @68
 ;003FBE4F{L Arm<END>}#7
-Brazo I<END>
+L Arm<END>
 |
 @69
 ;003FBE55{R Arm<END>}#7
-Brazo D<END>
+R Arm<END>
 |
 @70
 ;003FBE5B{Foot<END>}#6
-Pie<END>
+Foot<END>
 |
 @71
 ;003FBE60{Heel<END>}#6
-Talón<END>
+Heel<END>
 |
 @72
 ;003FBE65{Core<END>}#6
-Núcleo<END>
+Core<END>
 |
 @73
 ;003FBE6A{Trggr.<END>}#8
-Gatlls<END>
+Trggr.<END>
 |
 @74
 ;003FBE71{0<END>}#3
@@ -348,7 +348,7 @@ Gatlls<END>
 |
 @88
 ;003FBE8D{Set<END>}#5
-Equipar<END>
+Set<END>
 |
 @89
 ;003FBE91{ <END>}#3
@@ -356,11 +356,11 @@ Equipar<END>
 |
 @90
 ;003FBE93{Sold<END>}#6
-Vendido<END>
+Sold<END>
 |
 @91
 ;003FBE98{N・A<END>}#5
-N/D<END>
+N・A<END>
 |
 @92
 ;003FBE9C{E<END>}#3
@@ -376,11 +376,11 @@ BGD<END>
 |
 @95
 ;003FBEA8{Battle Shoot<END>}#14
-Bata<ll>a Disp.<END>
+Battle Shoot<END>
 |
 @96
 ;003FBEB5{Last battle<END>}#13
-Última Bata<ll>a.<END>
+Ultima batal.<END>
 |
 @97
 ;003FBEC1{:  :<END>}#6
@@ -388,15 +388,15 @@ Bata<ll>a Disp.<END>
 |
 @98
 ;003FBEC6{BattleID<END>}#10
-IDBata<ll>a<END>
+BattleID<END>
 |
 @99
 ;003FBECF{Match<END>}#7
-B<END>
+Derr.<END>
 |
 @100
 ;003FBED5{Win<END>}#5
-G<END>
+Gn.<END>
 |
 @101
 ;003FBED9{ <END>}#3
@@ -408,7 +408,7 @@ Rondas<END>
 |
 @103
 ;003FBEE2{People Met<END>}#12
-P. Conocidos<END>
+People Met<END>
 |
 @104
 ;003FBEED{・    <END>}#7
@@ -416,81 +416,81 @@ P. Conocidos<END>
 |
 @105
 ;003FBEF3{Normal<END>}#8
-Comunes<END>
+Normal<END>
 |
 @106
 ;003FBEFA{Special<END>}#9
-Especiales<END>
+Especial<END>
 |
 @107
 ;003FBF02{Normal Parts<END>}#14
-Pieza Común<END>
+Piezas Norm.<END>
 |
 @108
 ;003FBF0F{Special Parts<END>}#15
-Pieza Esp.<END>
+Piezas Espec.<END>
 |
 @109
 ;003FBF1D{SPA-BP<END>}#8
-HE-BP<END>
+SPA-BP<END>
 |
 @110
 ;003FBF24{SPA-Part<END>}#10
-HE-Pieza<END>
+SPA-Part<END>
 |
 @111
 ;003FBF2D{SPA-BM<END>}#8
-HE-BM<END>
+SPA-BM<END>
 |
 @112
 ;003FBF34{B-Dabattle<END>}#12
-B-Dabatallas<END>
+B-Dabatalla<END>
 |
 @113
 ;003FBF3F{[SPA ・ machine]<END>}#17
-[HE / máquina]<END>
+[SPA ・ machine]<END>
 |
 @114
 ;003FBF4F{[Personal SPA]<END>}#16
-[HE Personal]<END>
+[Personal SPA]<END>
 |
 @115
 ;003FBF5E{[SPA-Part]<END>}#12
-[HE-Pieza]<END>
+[SPA-Part]<END>
 |
 @116
 ;003FBF69{[Available character]<END>}#23
-[Personaje Disp.]<END>
+[Available character]<END>
 |
 @117
 ;003FBF7F{[Parts]<END>}#9
-[Piezas]<END>
+[Parts]<END>
 |
 @118
 ;003FBF87{[Machines]<END>}#12
-[Máquinas]<END>
+[Machines]<END>
 |
 @119
 ;003FBF92{#This part cannot be sold.<END>}#28
-#Esta pieza no puede ser vendida.<END>
+#This part cannot be sold.<END>
 |
 @120
 ;003FBFAD{#This part cannot be sold.<END>}#28
-#Esta pieza no puede ser vendida.<END>
+#This part cannot be sold.<END>
 |
 @121
 ;003FBFC8{B-Daspirits<END>}#13
-B-Daspíritu<END>
+B-Daspirits<END>
 |
 @122
 ;003FBFD4{B-Daballs<END>}#11
-B-Dabombas<END>
+B-Daballs<END>
 |
 @123
 ;003FBFDE{ball(s)<END>}#9
-bola(s)<END>
+ball(s)<END>
 |
 @124
 ;003FBFE6{ or more<END>}#10
- o más<END>
+ or more<END>
 |
