@@ -16,3 +16,4 @@ org $B7FA00
 
 	db "Tranlation by koda 2026."
 	db "This fan translation was made for fans and it's free. If you paid for it, you were scammed."
+	db "build_13_12_2026_21:16"

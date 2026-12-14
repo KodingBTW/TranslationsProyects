@@ -127,6 +127,10 @@ echo.
 echo [OK] All text scripts inserted
 echo.
 
+::=====================================
+:: Force Debbug ROM (use :: to disable)
+::=====================================
+::tools\flips --apply "debbug_tools/DKC3_debbug.ips" %ROM_ESP%
 ::=============
 :: Create Patch
 ::=============

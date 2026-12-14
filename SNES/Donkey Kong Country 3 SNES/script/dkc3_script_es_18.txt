@@ -97,7 +97,7 @@
 |
 @25
 ;{<02>Let's shove them on and see<LINE>what happens.<LINE>}
-<02>Encájalas a<LINE>ver qué ocurre!<LINE>
+<02>Encájalas a<LINE>ver qué ocurre.<LINE>
 |
 @26
 ;{<03>Well, they're all on;<LINE>doesn't seem to have<LINE>done much though.<LINE>}

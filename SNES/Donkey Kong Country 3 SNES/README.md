@@ -28,8 +28,8 @@ Esperar a que termine, esto generará "Donkey Kong Country 3 (ESP).sfc"
 
 ```
 Database: No-Intro: Super Nintendo Entertainment System (v. 20210222-050638)
-File/ROM SHA-1: A05C257B4CB66DFD3172A6082C5CA6F48958F879
-File/ROM CRC32: 4421BC3E
+File/ROM SHA-1: 5A6C8B3C9A436536CA00E56B4B775113D18EFF06
+File/ROM CRC32: 3491BAC8
 ```
 
 Además se crearán 2 parches "Donkey Kong Country 3 (ESP).bps" y
@@ -70,6 +70,10 @@ Versión 1.1 (07/01/2026):
 - Arreglado error que crashea el juego tras intentar guardar la partida en 
   cueva de Wrinkly tras ciertas condiciones.
 
+Versión 1.2 (13/12/2026):
+- Arreglado un error de un signo en un diálogo de Boomer.
+
+
 ## 3. ERRORES CONOCIDOS
 
 Pregunta:
@@ -86,7 +90,7 @@ Solución:
 4) Para que el cambio sea permanente, vaya a la cueva de Wrinkly y guarde la
    partida nuevamente.
 
-## 4. ACERCA DE LA TRADUCCION
+## 4. ACERCA DE LA TRADUCCIÓN
 
 Para esta traducción se creó una herramienta de autoría propia que permite
 editar textos comprimidos. Para ello, también se modificaron los punteros

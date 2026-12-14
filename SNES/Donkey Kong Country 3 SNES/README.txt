@@ -52,6 +52,9 @@ Versión 1.0 (04/01/2026):
 Versión 1.1 (07/01/2026):
 - Arreglado error que crashea el juego tras intentar guardar la partida en 
   cueva de Wrinkly tras ciertas condiciones.
+  
+Versión 1.2 (13/12/2026):
+- Arreglado un error de un signo en un diálogo de Boomer.
 
 --------------------------------------------------------------------------------
 3. ERRORES CONOCIDOS
@@ -72,7 +75,7 @@ Solución:
    partida nuevamente.
 
 --------------------------------------------------------------------------------
-4. ACERCA DE LA TRADUCCION
+4. ACERCA DE LA TRADUCCIÓN
 --------------------------------------------------------------------------------
 
 
